@@ -40,6 +40,7 @@
 .info-perso-container .forms-container form label {
     font-weight: 900;
     display: block;
+    cursor: pointer;
 }
 
 .info-perso-container .forms-container form .element {
