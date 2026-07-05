@@ -221,6 +221,7 @@
 .password-modal label {
     font-weight: 900;
     display: block;
+    cursor: pointer;
 }
 
 .close-password-overlay,
