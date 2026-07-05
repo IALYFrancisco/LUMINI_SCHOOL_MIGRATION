@@ -31,6 +31,7 @@
 
 .info-perso-container .forms-container .left form button:disabled {
     background-color: gray;
+    transform: none;
 }
 
 .info-perso-container .forms-container form fieldset {
