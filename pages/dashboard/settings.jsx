@@ -261,15 +261,15 @@ export default function Settings(){
                     <p>Choisissez un <span className="red">mot de passe fort (combiné de majuscule, miniscule, caractères spéciaux et nombres).</span> <br /> Vous seriez déconnecté quand votre mot de passe sera changé.</p>
                 </div>
                 <div className="element">
-                    <label>Votre mot de passe actuel :</label>
-                    <input type="password" id="currentPassword" placeholder='Mot de passe actuel' { ...registerChangePassword('currentChangePassword') } required/>
+                    <label htmlFor="currentChangePassword">Votre mot de passe actuel :</label>
+                    <input type="password" id="currentChangePassword" placeholder='Mot de passe actuel' { ...registerChangePassword('currentChangePassword') } required/>
                 </div>
                 <div className="element">
-                    <label>Votre nouveau mot de passe :</label>
+                    <label htmlFor="newChangePassword">Votre nouveau mot de passe :</label>
                     <input type="password" id="newChangePassword" placeholder='Nouveau mot de passe' { ...registerChangePassword('newChangePassword') } required/>
                 </div>
                 <div className="element">
-                    <label>Confirmer le nouveau mot de passe :</label>
+                    <label htmlFor="confirmNewChangePassword">Confirmer le nouveau mot de passe :</label>
                     <input type="password" id="confirmNewChangePassword" placeholder='Confirmation nouveau mot de passe' { ...registerChangePassword('confirmNewChangePassword') } required/>
                 </div>
                 <div className="password-modal-actions">
