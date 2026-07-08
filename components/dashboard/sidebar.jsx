@@ -56,7 +56,7 @@ export default function Sidebar(){
                             </Link>
                         </li>
                         { user && (user.status === "superuser" || user.status === "admin") && <li>
-                            <Link href="/dashboard/articles"  className={router.pathname === "/dashboard/articles" ? "dash-link active" : "dash-link"}>
+                            <Link href="/dashboard/articles"  className={router.pathname.startsWith("/dashboard/articles") ? "dash-link active" : "dash-link"}>
                                 <Image src="/images/article.png" alt="icone article" width={50} height={50} priority />
                                 Articles
                             </Link>
