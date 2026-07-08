@@ -62,7 +62,7 @@ export default function Sidebar(){
                             </Link>
                         </li> }
                         { user && user.status === "superuser" && <li>
-                            <Link href="/dashboard/users" className={router.pathname === "/dashboard/users" ? "dash-link active" : "dash-link"}>
+                            <Link href="/dashboard/users" className={router.pathname.startsWith("/dashboard/users") ? "dash-link active" : "dash-link"}>
                                 <Image src="/images/group.png" alt="icone groupe" width={30} height={30} priority />
                                 Utilisateurs
                             </Link>
