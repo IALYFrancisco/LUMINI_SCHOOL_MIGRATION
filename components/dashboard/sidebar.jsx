@@ -68,7 +68,7 @@ export default function Sidebar(){
                             </Link>
                         </li> }
                         <li>
-                            <Link href="/dashboard/settings" className={router.pathname === "/dashboard/settings" ? "dash-link active" : "dash-link"}>
+                            <Link href="/dashboard/settings" className={router.pathname.startsWith("/dashboard/settings") ? "dash-link active" : "dash-link"}>
                                 <Image src="/images/settings.png" alt="icone paramètres" width={50} height={50} priority />
                                 Paramètres
                             </Link>
