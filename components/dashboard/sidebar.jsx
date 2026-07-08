@@ -50,7 +50,7 @@ export default function Sidebar(){
                             </Link>
                         </li>
                         <li>
-                            <Link href="/dashboard/transactions" className={ router.pathname === "/dashboard/transactions" ? "dash-link active" : "dash-link"}>
+                            <Link href="/dashboard/transactions" className={ router.pathname.startsWith("/dashboard/transactions") ? "dash-link active" : "dash-link"}>
                                 <Image src="/images/transactions.png" alt="icone transactions" width={50} height={50} priority />
                                 Transactions
                             </Link>
