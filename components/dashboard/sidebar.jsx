@@ -44,7 +44,7 @@ export default function Sidebar(){
                             </Link>
                         </li> }
                         <li>
-                            <Link href="/dashboard/inscriptions" className={ router.pathname.startsWith("/dashboard/inscriptions") ? "dash-link active" : "dash-link"}>
+                            <Link href="/dashboard/inscriptions" className={ ( router.pathname.startsWith("/dashboard/inscriptions") || router.pathname === "/dashboard/payments" ) ? "dash-link active" : "dash-link"}>
                                 <Image src="/images/inscription.png" alt="icone inscription" width={50} height={50} priority />
                                 Inscriptions
                             </Link>
