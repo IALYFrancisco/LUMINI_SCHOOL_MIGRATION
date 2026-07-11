@@ -38,37 +38,37 @@ export default function Sidebar(){
                 <li>
                     <ul>
                         { user && (user.status === "superuser" || user.status === "admin") && <li>
-                            <Link href="/dashboard" className={ router.pathname === "/dashboard" ? "dash-link active" : "dash-link"}>
+                            <Link href="/dashboard" className={ (router.pathname === "/dashboard" || router.pathname.startsWith("/dashboard/formation")) ? "dash-link active" : "dash-link"}>
                                 <Image src="/images/formations.png" alt="icone formations" width={48} height={48} priority />
                                 Formations
                             </Link>
                         </li> }
                         <li>
-                            <Link href="/dashboard/inscriptions" className={ router.pathname === "/dashboard/inscriptions" ? "dash-link active" : "dash-link"}>
+                            <Link href="/dashboard/inscriptions" className={ ( router.pathname.startsWith("/dashboard/inscriptions") || router.pathname === "/dashboard/payments" ) ? "dash-link active" : "dash-link"}>
                                 <Image src="/images/inscription.png" alt="icone inscription" width={50} height={50} priority />
                                 Inscriptions
                             </Link>
                         </li>
                         <li>
-                            <Link href="/dashboard/transactions" className={ router.pathname === "/dashboard/transactions" ? "dash-link active" : "dash-link"}>
+                            <Link href="/dashboard/transactions" className={ router.pathname.startsWith("/dashboard/transactions") ? "dash-link active" : "dash-link"}>
                                 <Image src="/images/transactions.png" alt="icone transactions" width={50} height={50} priority />
                                 Transactions
                             </Link>
                         </li>
                         { user && (user.status === "superuser" || user.status === "admin") && <li>
-                            <Link href="/dashboard/articles"  className={router.pathname === "/dashboard/articles" ? "dash-link active" : "dash-link"}>
+                            <Link href="/dashboard/articles"  className={router.pathname.startsWith("/dashboard/articles") ? "dash-link active" : "dash-link"}>
                                 <Image src="/images/article.png" alt="icone article" width={50} height={50} priority />
                                 Articles
                             </Link>
                         </li> }
                         { user && user.status === "superuser" && <li>
-                            <Link href="/dashboard/users" className={router.pathname === "/dashboard/users" ? "dash-link active" : "dash-link"}>
+                            <Link href="/dashboard/users" className={router.pathname.startsWith("/dashboard/users") ? "dash-link active" : "dash-link"}>
                                 <Image src="/images/group.png" alt="icone groupe" width={30} height={30} priority />
                                 Utilisateurs
                             </Link>
                         </li> }
                         <li>
-                            <Link href="/dashboard/settings" className={router.pathname === "/dashboard/settings" ? "dash-link active" : "dash-link"}>
+                            <Link href="/dashboard/settings" className={router.pathname.startsWith("/dashboard/settings") ? "dash-link active" : "dash-link"}>
                                 <Image src="/images/settings.png" alt="icone paramètres" width={50} height={50} priority />
                                 Paramètres
                             </Link>
