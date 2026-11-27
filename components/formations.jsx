@@ -1,6 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import { FormationsSlider } from "./formations-slider";
 import Link from "next/link";
+import { FormationsLoader } from "./loaders/formationsLoader";
 
 export function Formations(){
     return(
@@ -11,8 +12,8 @@ export function Formations(){
                     <p>On propose aux apprentis des modules de formation de haute qualité avec des supports, fruits de prudence et d'amour. Nos formations sont variées sur tout les secteurs de l'informatique.</p>
                 </div>
                 <div className="cards-container">
-                    <FormationsSlider></FormationsSlider>
-                    
+                    {/* <FormationsSlider></FormationsSlider> */}
+                    <FormationsLoader></FormationsLoader>
                 </div>
                 <Link href="/formations">
                     <button>Voir toute les formations</button>

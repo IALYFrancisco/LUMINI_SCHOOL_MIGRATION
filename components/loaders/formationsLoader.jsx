@@ -1,3 +1,11 @@
 export function FormationsLoader(){
-    return(<h1>Hello user</h1>)
+    return(
+        <div className="card-loaders-container">
+            <div className="card"></div>
+            <div className="card"></div>
+            <div className="card"></div>
+            <div className="card"></div>
+            <div className="card"></div>
+        </div>
+    )
 }
