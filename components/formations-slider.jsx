@@ -29,7 +29,7 @@ export function FormationsSlider() {
             <div className="next" onClick={()=> swiperRef.current?.slidePrev()}>
                 <Image src="/images/chevron.png" alt="flèche" width={30} height={30} priority/>
             </div>
-            {/* <Swiper
+            <Swiper
                 autoplay={{ delay: 3000, disableOnInteraction: false }}
                 loop={true}
                 pagination={{ clickable: true }}
@@ -64,7 +64,7 @@ export function FormationsSlider() {
                     </SwiperSlide>
                 ))}
             </>}
-            </Swiper> */}
+            </Swiper>
         </>
     )
 }
