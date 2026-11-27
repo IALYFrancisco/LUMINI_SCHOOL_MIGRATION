@@ -12,6 +12,7 @@ export function Formations(){
                 </div>
                 <div className="cards-container">
                     <FormationsSlider></FormationsSlider>
+                    
                 </div>
                 <Link href="/formations">
                     <button>Voir toute les formations</button>
