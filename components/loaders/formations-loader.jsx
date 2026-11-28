@@ -1,8 +1,6 @@
 import { Swiper, SwiperSlide } from "swiper/react";
 
 export function FormationsLoader() {
-    const swiperRef = useRef()
-
     return(
         <>
             <Swiper
