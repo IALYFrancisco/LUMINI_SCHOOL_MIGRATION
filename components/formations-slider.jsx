@@ -6,7 +6,9 @@ import axios from "axios";
 import Link from "next/link";
 import Image from "next/image"
 
-export function FormationsSlider() {
+export function FormationsSlider({
+    formations
+}) {
     const swiperRef = useRef()
 
     if(formations) return(
