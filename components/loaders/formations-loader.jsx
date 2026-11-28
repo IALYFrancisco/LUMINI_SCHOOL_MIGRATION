@@ -37,6 +37,10 @@ export function FormationsLoader() {
                     <div className="card">
                     </div>
                 </SwiperSlide>
+                <SwiperSlide>
+                    <div className="card">
+                    </div>
+                </SwiperSlide>
             </>
             </Swiper>
         </>

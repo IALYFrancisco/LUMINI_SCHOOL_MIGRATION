@@ -35,11 +35,9 @@ export function FormationsSlider({
                 }}
 
             >
-            {/* { formations &&  */}
-            <>
-                { formations.map( formation => (
+                { formations && formations.map( formation =>
                     <SwiperSlide key={formation._id}>
-                        <div className="card" key={formation._id}>
+                        <div className="card">
                             <div className="formation-image">
                                 <Image src={ (formation.image.startsWith('https') || formation.image.startsWith('http')) ? formation.image : `${process.env.NEXT_PUBLIC_API_BASE_URL}/${formation.image}` } alt={formation.title} width={500} height={500} unoptimized={ process.env.NEXT_PUBLIC_NODE_ENV === "development" } priority/>
                             </div>
@@ -52,9 +50,7 @@ export function FormationsSlider({
                             </div>
                         </div>
                     </SwiperSlide>
-                ))}
-            </>
-            {/* } */}
+                )}
             </Swiper>
         </>
     )

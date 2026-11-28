@@ -48,19 +48,20 @@ export function ArticlesSlider() {
                     1350 : { slidesPerView: 3 }
                 }}
             >
-                { articles && articles.map( article => <SwiperSlide key={article._id}>
-                    <article className="card">
-                        <div className="blog-image">
-                            <Image src={ (article.image.startsWith('https') || article.image.startsWith('http')) ? article.image : `${process.env.NEXT_PUBLIC_API_BASE_URL}/${article.image}` } alt={article.title} width={500} height={500} unoptimized={ process.env.NEXT_PUBLIC_NODE_ENV === "development" } priority />
-                        </div>
-                        <div className="blog-infos">
-                            <h4>{article.title}</h4>
-                            <p dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(article.contents) }}></p>
-                            <Link href={`/article/${article.slug}`}>
-                                <button>Lire plus</button>
-                            </Link>
-                        </div>
-                    </article>
+                { articles && articles.map( article =>
+                    <SwiperSlide key={article._id}>
+                        <article className="card">
+                            <div className="blog-image">
+                                <Image src={ (article.image.startsWith('https') || article.image.startsWith('http')) ? article.image : `${process.env.NEXT_PUBLIC_API_BASE_URL}/${article.image}` } alt={article.title} width={500} height={500} unoptimized={ process.env.NEXT_PUBLIC_NODE_ENV === "development" } priority />
+                            </div>
+                            <div className="blog-infos">
+                                <h4>{article.title}</h4>
+                                <p dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(article.contents) }}></p>
+                                <Link href={`/article/${article.slug}`}>
+                                    <button>Lire plus</button>
+                                </Link>
+                            </div>
+                        </article>
                 </SwiperSlide>) }
             </Swiper>
         </>
