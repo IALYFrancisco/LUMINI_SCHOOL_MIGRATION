@@ -35,7 +35,7 @@ export function FormationsSlider({
                 }}
 
             >
-                { formations && formations.map( formation =>
+                { formations.map( formation =>
                     <SwiperSlide key={formation._id}>
                         <div className="card">
                             <div className="formation-image">
