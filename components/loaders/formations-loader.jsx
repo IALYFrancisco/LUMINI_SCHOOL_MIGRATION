@@ -9,7 +9,7 @@ export function FormationsLoader() {
                 pagination={{ clickable: true }}
                 spaceBetween={30}
                 slidesPerView={5}
-                onSwiper={(swiper)=> (swiperRef.current = swiper)}
+                // onSwiper={(swiper)=> (swiperRef.current = swiper)}
                 modules={[Navigation, Autoplay]}
                 breakpoints={{
                     0 : { slidesPerView: 1 },
@@ -21,22 +21,10 @@ export function FormationsLoader() {
 
             >
             <>
-                { formations.map( formation => (
-                    <SwiperSlide key={formation._id}>
-                        <div className="card" key={formation._id}>
-                            <div className="formation-image">
-                                <Image src={ (formation.image.startsWith('https') || formation.image.startsWith('http')) ? formation.image : `${process.env.NEXT_PUBLIC_API_BASE_URL}/${formation.image}` } alt={formation.title} width={500} height={500} unoptimized={ process.env.NEXT_PUBLIC_NODE_ENV === "development" } priority/>
-                            </div>
-                            <div className="formation-infos">
-                                <h4>{formation.title}</h4>
-                                <p>{formation.description}</p>
-                                <Link href={`/registrations/formation/${formation._id}`}>
-                                    <button>S'inscrire</button>
-                                </Link>
-                            </div>
-                        </div>
-                    </SwiperSlide>
-                ))}
+                <SwiperSlide>
+                    <div className="card">
+                    </div>
+                </SwiperSlide>
             </>
             </Swiper>
         </>
