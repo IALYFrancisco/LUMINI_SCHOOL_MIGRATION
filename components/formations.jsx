@@ -1,6 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import { useState, useEffect } from "react";
 import { FormationsSlider } from "./formations-slider";
+import axios from "axios";
 import Link from "next/link";
 import 'swiper/css';
 
