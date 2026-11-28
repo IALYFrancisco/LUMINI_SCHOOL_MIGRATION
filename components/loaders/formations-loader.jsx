@@ -4,13 +4,9 @@ export function FormationsLoader() {
     return(
         <>
             <Swiper
-                // autoplay={{ delay: 3000, disableOnInteraction: false }}
-                // loop={true}
                 pagination={{ clickable: true }}
                 spaceBetween={30}
                 slidesPerView={5}
-                // onSwiper={(swiper)=> (swiperRef.current = swiper)}
-                // modules={[Navigation, Autoplay]}
                 breakpoints={{
                     0 : { slidesPerView: 1 },
                     460 : { slidesPerView: 2 },
