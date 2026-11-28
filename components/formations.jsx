@@ -4,6 +4,7 @@ import { FormationsSlider } from "./formations-slider";
 import axios from "axios";
 import Link from "next/link";
 import 'swiper/css';
+import { FormationsLoader } from "./loaders/formations-loader";
 
 export function Formations(){
 
@@ -31,7 +32,7 @@ export function Formations(){
                         />
                     }
                     {
-                        loading && 
+                        loading && <FormationsLoader/>
                     }
                 </div>
                 <Link href="/formations">

@@ -10,7 +10,7 @@ export function FormationsLoader() {
                 spaceBetween={30}
                 slidesPerView={5}
                 // onSwiper={(swiper)=> (swiperRef.current = swiper)}
-                modules={[Navigation, Autoplay]}
+                // modules={[Navigation, Autoplay]}
                 breakpoints={{
                     0 : { slidesPerView: 1 },
                     460 : { slidesPerView: 2 },
@@ -21,6 +21,22 @@ export function FormationsLoader() {
 
             >
             <>
+                <SwiperSlide>
+                    <div className="card">
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className="card">
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className="card">
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className="card">
+                    </div>
+                </SwiperSlide>
                 <SwiperSlide>
                     <div className="card">
                     </div>
