@@ -67,7 +67,7 @@ export function Nav(){
             <div className="mobile-menu" onClick={handleClick}>
                 <ul>
                     <li onClick={handleClick}>
-                        <Link  onClick={handleClick} href="/" end className={router.pathname === "/" ? "nav-link active" : "nav-link"}>Accueil</Link>
+                        <Link  onClick={handleClick} href="/" className={router.pathname === "/" ? "nav-link active" : "nav-link"}>Accueil</Link>
                     </li>
                     <li onClick={handleClick}>
                         <Link  onClick={handleClick} href="/formations" className={router.pathname === "/formations" ? "nav-link active" : "nav-link"}>Formations</Link>
