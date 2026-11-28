@@ -10,12 +10,14 @@ import Image from "next/image"
 export function ArticlesSlider() {
 
     const [ articles, setArticles ] = useState([])
+    const [ loading, setLoading ] = useState(true)
 
     useEffect(()=>{
         axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/article/get`, { withCredentials: true })
         .then((response)=>{
             setArticles(response.data.filter(article => article.published === true))
         })
+        .finally(()=>setLoading(false))
     }, [])
 
     const swiperRef = useRef()
@@ -28,11 +30,8 @@ export function ArticlesSlider() {
             <div className="next" onClick={()=> swiperRef.current?.slidePrev()}>
                 <Image src="/images/chevron-noir.png" alt="flèche" width={30} height={30} priority />
             </div>
-            { articles.length == 0 && <div className="article-slider-loader">
-                <p>Chargement ...</p>
-            </div>
-            }
-            <Swiper
+            
+            { !loading && <Swiper
                 autoplay={{ delay: 3000, disableOnInteraction: false }}
                 loop={true}
                 pagination={{ clickable: true }}
@@ -62,8 +61,9 @@ export function ArticlesSlider() {
                                 </Link>
                             </div>
                         </article>
-                </SwiperSlide>) }
-            </Swiper>
+                    </SwiperSlide>
+                )}
+            </Swiper> }
         </>
     )
 }
