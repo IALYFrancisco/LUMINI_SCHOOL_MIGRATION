@@ -1,13 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import { Swiper, SwiperSlide } from "swiper/react";
-import { useRef } from "react";
-import { Autoplay, Navigation } from "swiper/modules";
-import Link from "next/link";
-import Image from "next/image"
 
-export function FormationsSlider({
-    formations
-}) {
+export function FormationsLoader() {
     const swiperRef = useRef()
 
     return(
