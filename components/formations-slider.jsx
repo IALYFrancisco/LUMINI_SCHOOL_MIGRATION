@@ -6,12 +6,6 @@ export function FormationsLoader() {
 
     return(
         <>
-            <div className="prev" onClick={()=> swiperRef.current?.slideNext()}>
-                <Image src="/images/chevron.png" alt="flèche" width={30} height={30} priority/>
-            </div>
-            <div className="next" onClick={()=> swiperRef.current?.slidePrev()}>
-                <Image src="/images/chevron.png" alt="flèche" width={30} height={30} priority/>
-            </div>
             <Swiper
                 autoplay={{ delay: 3000, disableOnInteraction: false }}
                 loop={true}
