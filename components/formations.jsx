@@ -8,6 +8,13 @@ export function Formations(){
 
     var [ formations, setFormations ] = useState([])
     var [ loading, setLoading ] = useState(true)
+
+    useEffect(()=>{
+        axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/formation/get`, { withCredentials: true })
+            .then((response)=>setFormations(response.data.filter( f => f.published === true )))
+            .catch(()=>setFormations([]))
+            .finally(()=>setLoading(false))
+    }, [])
     
     return(
         <section id="demo-formations">

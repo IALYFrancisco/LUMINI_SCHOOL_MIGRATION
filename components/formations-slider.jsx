@@ -9,14 +9,6 @@ import Image from "next/image"
 export function FormationsSlider() {
     const swiperRef = useRef()
 
-    useEffect(()=>{
-        axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/formation/get`, { withCredentials: true })
-            .then((response)=>setFormations(response.data.filter( f => f.published === true )))
-            .catch(()=>setFormations([]))
-            .finally(()=>setLoading(false))
-    }, [])
-
-    if(loading) return <p>Chargement ...</p>
     if(formations) return(
         <>
             <div className="prev" onClick={()=> swiperRef.current?.slideNext()}>
