@@ -10,7 +10,7 @@ export function FormationsSlider({
 }) {
     const swiperRef = useRef()
 
-    if(formations) return(
+    return(
         <>
             <div className="prev" onClick={()=> swiperRef.current?.slideNext()}>
                 <Image src="/images/chevron.png" alt="flèche" width={30} height={30} priority/>
@@ -35,7 +35,8 @@ export function FormationsSlider({
                 }}
 
             >
-            { formations && <>
+            {/* { formations &&  */}
+            <>
                 { formations.map( formation => (
                     <SwiperSlide key={formation._id}>
                         <div className="card" key={formation._id}>
@@ -52,7 +53,8 @@ export function FormationsSlider({
                         </div>
                     </SwiperSlide>
                 ))}
-            </>}
+            </>
+            {/* } */}
             </Swiper>
         </>
     )
