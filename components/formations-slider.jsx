@@ -1,8 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import { Swiper, SwiperSlide } from "swiper/react";
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 import { Autoplay, Navigation } from "swiper/modules";
-import axios from "axios";
 import Link from "next/link";
 import Image from "next/image"
 
