@@ -1,6 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import { Swiper, SwiperSlide } from "swiper/react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { Autoplay, Navigation } from "swiper/modules";
 import axios from "axios";
 import Link from "next/link";
@@ -8,9 +8,6 @@ import Image from "next/image"
 
 export function FormationsSlider() {
     const swiperRef = useRef()
-
-    var [ formations, setFormations ] = useState([])
-    var [ loading, setLoading ] = useState(true)
 
     useEffect(()=>{
         axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/formation/get`, { withCredentials: true })

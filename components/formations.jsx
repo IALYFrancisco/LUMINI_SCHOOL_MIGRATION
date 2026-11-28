@@ -1,9 +1,14 @@
 /* eslint-disable react/no-unescaped-entities */
+import { useState } from "react";
 import { FormationsSlider } from "./formations-slider";
 import Link from "next/link";
 import 'swiper/css';
 
 export function Formations(){
+
+    var [ formations, setFormations ] = useState([])
+    var [ loading, setLoading ] = useState(true)
+    
     return(
         <section id="demo-formations">
             <section className="formations-container">
