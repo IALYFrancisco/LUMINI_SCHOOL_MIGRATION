@@ -1,6 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import { FormationsSlider } from "./formations-slider";
 import Link from "next/link";
+import 'swiper/css';
 
 export function Formations(){
     return(
