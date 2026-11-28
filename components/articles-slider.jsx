@@ -48,7 +48,7 @@ export function ArticlesSlider() {
                     1350 : { slidesPerView: 3 }
                 }}
             >
-                { articles && articles.map( article =>
+                { articles.map( article =>
                     <SwiperSlide key={article._id}>
                         <article className="card">
                             <div className="blog-image">
