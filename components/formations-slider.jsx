@@ -1,11 +1,23 @@
 /* eslint-disable react/no-unescaped-entities */
 import { Swiper, SwiperSlide } from "swiper/react";
+import { useRef } from "react";
+import { Autoplay, Navigation } from "swiper/modules";
+import Link from "next/link";
+import Image from "next/image"
 
-export function FormationsLoader() {
+export function FormationsSlider({
+    formations
+}) {
     const swiperRef = useRef()
 
-    return(
+    if(formations) return(
         <>
+            <div className="prev" onClick={()=> swiperRef.current?.slideNext()}>
+                <Image src="/images/chevron.png" alt="flèche" width={30} height={30} priority/>
+            </div>
+            <div className="next" onClick={()=> swiperRef.current?.slidePrev()}>
+                <Image src="/images/chevron.png" alt="flèche" width={30} height={30} priority/>
+            </div>
             <Swiper
                 autoplay={{ delay: 3000, disableOnInteraction: false }}
                 loop={true}
@@ -23,7 +35,7 @@ export function FormationsLoader() {
                 }}
 
             >
-            <>
+            { formations && <>
                 { formations.map( formation => (
                     <SwiperSlide key={formation._id}>
                         <div className="card" key={formation._id}>
@@ -40,7 +52,7 @@ export function FormationsLoader() {
                         </div>
                     </SwiperSlide>
                 ))}
-            </>
+            </>}
             </Swiper>
         </>
     )
