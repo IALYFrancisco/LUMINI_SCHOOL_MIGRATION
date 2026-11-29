@@ -116,3 +116,16 @@
         width: 100%;
     }
 }
+
+/* ---------------------------------- */
+
+.registrations-container .badges {
+    display: flex;
+}
+
+.registrations-container .badges span {
+    color: var(--thirdly);
+    background-color: var(--primary);
+    padding: 8px 14px;
+    border-radius: 60px;
+}
