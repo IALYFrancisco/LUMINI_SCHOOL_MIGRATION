@@ -108,6 +108,11 @@ export default function Registrations({ formation: initialFormation }) {
                         { formation.map(f =>
                             <span key={f._id}>
                                 <h1>Détails de la formation <span className="title">"{f.title}"</span></h1>
+                                <div className="badges">
+                                    <span className="location">
+                                        
+                                    </span>
+                                </div>
                                 {/* <h2>Inscription à la formation <span className="title">"{f.title}"</span></h2>
                                 <p>Veuillez <a href="#submition" className="colored" style={{ textDecoration: "underline" }}>soumettre votre inscription</a> pour que vous soyez inscrit à cette formation 📖 .</p>
                                 <form onSubmit={handleSubmit(_handleSubmit)}>
