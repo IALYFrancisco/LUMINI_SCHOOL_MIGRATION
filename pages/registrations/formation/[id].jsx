@@ -104,9 +104,10 @@ export default function Registrations({ formation: initialFormation }) {
                 <Nav></Nav>
                 { formation &&
                     <section className="registrations-container">
-                        {/* { formation.map(f =>
+                        { formation.map(f =>
                             <span key={f._id}>
-                                <h2>Inscription à la formation <span className="title">"{f.title}"</span></h2>
+                                <h1>Détails de la formation <span className="title">"{f.title}"</span></h1>
+                                {/* <h2>Inscription à la formation <span className="title">"{f.title}"</span></h2>
                                 <p>Veuillez <a href="#submition" className="colored" style={{ textDecoration: "underline" }}>soumettre votre inscription</a> pour que vous soyez inscrit à cette formation 📖 .</p>
                                 <form onSubmit={handleSubmit(_handleSubmit)}>
                                     <div>
@@ -148,9 +149,9 @@ export default function Registrations({ formation: initialFormation }) {
                                             { !registrationLoading && <Image src="/images/send (2).png" alt="icone fusé en papier" width={64} height={64} priority />}
                                         </button>
                                     </div>
-                                </form>
+                                </form> */}
                             </span>
-                        ) } */}
+                        ) }
                     </section>
                 }
             </>
