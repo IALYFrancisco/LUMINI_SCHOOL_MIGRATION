@@ -1,14 +1,17 @@
-.formations-container .card {
-    min-width: 200px;
-    height: 300px;
-    box-shadow: 3px 3px 10px rgba(220, 220, 220, 0.524), -3px -3px 10px rgba(128, 128, 128, 0.524);
-    border: 1px solid var(--primary);
-    position: relative;
-    cursor: pointer;
-    transition: .3s;
+.formations-container .card.loader {
+    /* min-width: 200px; */
+    /* height: 300px; */
+    /* box-shadow: 3px 3px 10px rgba(220, 220, 220, 0.524), -3px -3px 10px rgba(128, 128, 128, 0.524); */
+    border: none;
+    /* position: relative; */
+    /* cursor: pointer; */
+    cursor: default;
+    /* transition: .3s; */
 }
 
-.formations-container .card:hover {
-    transform: translateY(-10px);
-    transition: .3s;
+.formations-container .card.loader:hover {
+    /* transform: translateY(-10px); */
+    transform: none;
+    /* transition: .3s; */
+    transition: none;
 }
