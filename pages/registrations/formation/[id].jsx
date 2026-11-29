@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import { Nav } from "@/components/nav"
 import { useEffect, useState } from "react"
 import axios from "axios"
@@ -7,7 +6,7 @@ import { useForm } from "react-hook-form"
 import Loading from "@/components/loading"
 import { useRouter } from "next/router"
 import Image from "next/image"
-import IsAuthenticated from "@/components/isAuthenticated"
+// import IsAuthenticated from "@/components/isAuthenticated"
 import { toast } from "sonner"
 
 // 🔹 Génération des routes statiques
@@ -100,12 +99,12 @@ export default function Registrations({ formation: initialFormation }) {
 
     if(loading) return(<Loading/>)
     if(!loading) return(
-        <IsAuthenticated>
+        // <IsAuthenticated>
             <>
                 <Nav></Nav>
                 { formation &&
                     <section className="registrations-container">
-                        { formation.map(f =>
+                        {/* { formation.map(f =>
                             <span key={f._id}>
                                 <h2>Inscription à la formation <span className="title">"{f.title}"</span></h2>
                                 <p>Veuillez <a href="#submition" className="colored" style={{ textDecoration: "underline" }}>soumettre votre inscription</a> pour que vous soyez inscrit à cette formation 📖 .</p>
@@ -151,10 +150,10 @@ export default function Registrations({ formation: initialFormation }) {
                                     </div>
                                 </form>
                             </span>
-                        ) }
+                        ) } */}
                     </section>
                 }
             </>
-        </IsAuthenticated>
+        // </IsAuthenticated>
     )
 }
