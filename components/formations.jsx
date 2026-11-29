@@ -25,14 +25,15 @@ export function Formations(){
                     <p>On propose aux apprentis des modules de formation de haute qualité avec des supports, fruits de prudence et d'amour. Nos formations sont variées sur tout les secteurs de l'informatique.</p>
                 </div>
                 <div className="cards-container">
-                    { !loading && 
+                    {/* { !loading && 
                         <FormationsSlider
                             formations={formations}
                         />
-                    }
-                    {
-                        loading && <FormationsLoader/>
-                    }
+                    } */}
+                    {/* { */}
+                        {/* loading && */}
+                        <FormationsLoader/>
+                    {/* } */}
                 </div>
                 <Link href="/formations">
                     <button>Voir toute les formations</button>
