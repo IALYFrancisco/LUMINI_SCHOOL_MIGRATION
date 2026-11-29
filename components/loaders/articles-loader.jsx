@@ -16,7 +16,15 @@ export function ArticlesSlider() {
                     1350 : { slidesPerView: 3 }
                 }}
             >
-                <SwiperSlide key={article._id}>
+                <SwiperSlide>
+                    <article className="card">
+                    </article>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <article className="card">
+                    </article>
+                </SwiperSlide>
+                <SwiperSlide>
                     <article className="card">
                     </article>
                 </SwiperSlide>
