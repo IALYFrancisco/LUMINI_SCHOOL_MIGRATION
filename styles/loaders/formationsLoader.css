@@ -1,6 +1,7 @@
 .formations-container .card.loader {
     border: none;
     cursor: default;
+    animation: skeleton 1s linear infinite alternate;
 }
 
 .formations-container .card.loader:hover {
@@ -8,19 +9,18 @@
     transition: none;
 }
 
-.songs-list-skeleton td p {
-    animation: skeleton 1s linear infinite alternate;
-}
+/* .songs-list-skeleton td p {
+} */
 
-.songs-list-skeleton td span {
+/* .songs-list-skeleton td span {
     animation: skeleton 1s linear infinite alternate;
-}
+} */
 
 @keyframes skeleton {
     0%{
-        background-color: var(--first-skeleton-element-color);
+        background-color: #D4D4D4;
     }
     100%{
-        background-color: var(--second-skeleton-element-color);
+        background-color: #c4c4c4;
     }
 }
