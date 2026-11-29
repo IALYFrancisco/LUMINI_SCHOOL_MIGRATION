@@ -3,6 +3,7 @@ import { ArticlesSlider } from "./articles-slider"
 import Link from "next/link"
 import { useState, useEffect } from "react";
 import { ArticlesLoader } from "./loaders/articles-loader";
+import axios from "axios";
 
 export function Articles(){
 

@@ -19,7 +19,7 @@ export function ArticlesSlider({ articles }) {
                 <Image src="/images/chevron-noir.png" alt="flèche" width={30} height={30} priority />
             </div>
             
-            { !loading && <Swiper
+            <Swiper
                 autoplay={{ delay: 3000, disableOnInteraction: false }}
                 loop={true}
                 pagination={{ clickable: true }}
@@ -51,7 +51,7 @@ export function ArticlesSlider({ articles }) {
                         </article>
                     </SwiperSlide>
                 )}
-            </Swiper> }
+            </Swiper>
         </>
     )
 }
