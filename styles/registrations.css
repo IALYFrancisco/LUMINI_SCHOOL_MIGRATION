@@ -119,8 +119,13 @@
 
 /* ---------------------------------- */
 
+.registrations-container h1 {
+    margin-bottom: 20px;
+}
+
 .registrations-container .badges {
     display: flex;
+    column-gap: 8px;
 }
 
 .registrations-container .badges span {
