@@ -24,3 +24,12 @@
 /* .dashboard-songs-container table tbody.songs-list-skeleton tr:hover {
     background-color: transparent;
 } */
+
+@keyframes skeleton {
+    0%{
+        background-color: var(--first-skeleton-element-color);
+    }
+    100%{
+        background-color: var(--second-skeleton-element-color);
+    }
+}
