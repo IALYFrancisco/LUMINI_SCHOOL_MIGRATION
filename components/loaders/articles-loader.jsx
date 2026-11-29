@@ -17,15 +17,15 @@ export function ArticlesLoader() {
                 }}
             >
                 <SwiperSlide>
-                    <article className="card">
+                    <article className="card loader">
                     </article>
                 </SwiperSlide>
                 <SwiperSlide>
-                    <article className="card">
+                    <article className="card loader">
                     </article>
                 </SwiperSlide>
                 <SwiperSlide>
-                    <article className="card">
+                    <article className="card loader">
                     </article>
                 </SwiperSlide>
             </Swiper>

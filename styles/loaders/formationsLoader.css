@@ -1,4 +1,5 @@
-.formations-container .card.loader {
+.formations-container .card.loader,
+.blog-container .card.loader {
     border: none;
     cursor: default;
     animation: skeleton 1s linear infinite alternate;
