@@ -23,10 +23,8 @@ export function Articles(){
             <section>
                 <div className="left">
                     <div className="cards-container">
-                        {/* { !loading && <ArticlesSlider articles={articles}/> } */}
-                        {/* { loading &&  */}
-                        <ArticlesLoader/>
-                         {/* } */}
+                        { !loading && <ArticlesSlider articles={articles}/> }
+                        { loading && <ArticlesLoader/> }
                     </div>
                 </div>
                 <div className="right">
