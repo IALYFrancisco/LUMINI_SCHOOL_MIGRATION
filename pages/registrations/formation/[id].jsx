@@ -109,13 +109,13 @@ export default function Registrations({ formation: initialFormation }) {
                             <span key={f._id}>
                                 <h1>Détails de la formation <span className="title">"{f.title}"</span></h1>
                                 <div className="badges">
-                                    <span className="location">
+                                    <span className="location" title="Lieu de la formation">
                                         Anjanahary ( Gamo )
                                     </span>
-                                    <span className="duration">
+                                    <span className="duration" title="Durée">
                                         5 jours
                                     </span>
-                                    <span className="coursePrice">
+                                    <span className="coursePrice" title="Frais de formation">
                                         28 000 Ar
                                     </span>
                                 </div>
