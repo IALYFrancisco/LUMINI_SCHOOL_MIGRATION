@@ -1,14 +1,19 @@
 /* eslint-disable react/no-unescaped-entities */
 import { ArticlesSlider } from "./articles-slider"
 import Link from "next/link"
+import { useState } from "react";
 
 export function Articles(){
+
+    const [ articles, setArticles ] = useState([])
+    const [ loading, setLoading ] = useState(true)
+
     return(
         <section className="blog-container">
             <section>
                 <div className="left">
                     <div className="cards-container">
-                        <ArticlesSlider></ArticlesSlider>
+                        { !loading && <ArticlesSlider/> }
                     </div>
                 </div>
                 <div className="right">

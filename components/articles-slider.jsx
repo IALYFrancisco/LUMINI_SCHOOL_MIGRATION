@@ -8,9 +8,6 @@ import Image from "next/image"
 
 export function ArticlesSlider() {
 
-    const [ articles, setArticles ] = useState([])
-    const [ loading, setLoading ] = useState(true)
-
     useEffect(()=>{
         axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/article/get`, { withCredentials: true })
         .then((response)=>{
