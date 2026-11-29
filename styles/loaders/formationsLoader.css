@@ -9,13 +9,6 @@
     transition: none;
 }
 
-/* .songs-list-skeleton td p {
-} */
-
-/* .songs-list-skeleton td span {
-    animation: skeleton 1s linear infinite alternate;
-} */
-
 @keyframes skeleton {
     0%{
         background-color: #D4D4D4;
