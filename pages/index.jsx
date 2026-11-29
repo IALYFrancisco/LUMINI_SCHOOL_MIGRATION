@@ -7,6 +7,7 @@ import { Avis } from "@/components/avis";
 import Head from  'next/head'
 import { Contact } from "@/components/contact";
 import { Footer } from "@/components/footer";
+import 'swiper/css'
 
 export default function Home() {
   return (
