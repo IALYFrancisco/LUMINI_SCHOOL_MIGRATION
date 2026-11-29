@@ -21,7 +21,7 @@ export function Articles(){
             <section>
                 <div className="left">
                     <div className="cards-container">
-                        { !loading && <ArticlesSlider/> }
+                        { !loading && <ArticlesSlider articles={articles}/> }
                     </div>
                 </div>
                 <div className="right">

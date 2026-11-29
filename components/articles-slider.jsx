@@ -6,7 +6,7 @@ import DOMPurify from "isomorphic-dompurify"
 import Link from "next/link"
 import Image from "next/image"
 
-export function ArticlesSlider() {
+export function ArticlesSlider({ articles }) {
 
     const swiperRef = useRef()
 
