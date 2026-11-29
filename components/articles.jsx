@@ -1,7 +1,8 @@
 /* eslint-disable react/no-unescaped-entities */
 import { ArticlesSlider } from "./articles-slider"
 import Link from "next/link"
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { ArticlesLoader } from "./loaders/articles-loader";
 
 export function Articles(){
 
@@ -22,6 +23,7 @@ export function Articles(){
                 <div className="left">
                     <div className="cards-container">
                         { !loading && <ArticlesSlider articles={articles}/> }
+                        { loading && <ArticlesLoader/> }
                     </div>
                 </div>
                 <div className="right">
