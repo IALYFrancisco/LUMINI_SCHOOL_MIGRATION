@@ -51,14 +51,6 @@ export function Formations(){
                             </motion.div>
                         )}
                     </AnimatePresence>
-                    {/* { !loading && 
-                        <FormationsSlider
-                            formations={formations}
-                        />
-                    }
-                    {
-                        loading && <FormationsLoader/>
-                    } */}
                 </div>
                 <Link href="/formations">
                     <button>Voir toute les formations</button>
