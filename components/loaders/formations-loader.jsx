@@ -36,9 +36,7 @@ export function FormationsLoader() {
                             />
                         </motion.div>
                     </SwiperSlide>
-                ))
-
-                }
+                ))}
             </Swiper>
         </>
     )
