@@ -26,14 +26,39 @@ export function Formations(){
                     <p>On propose aux apprentis des modules de formation de haute qualité avec des supports, fruits de prudence et d'amour. Nos formations sont variées sur tout les secteurs de l'informatique.</p>
                 </div>
                 <div className="cards-container">
-                    { !loading && 
+                    <AnimatePresence mode="wait" initial={false}>
+                        { loading ? (
+                            <motion.div
+                                key="loader"
+                                initial={{ opacity: 0 }}
+                                animate={{ opacity: 1 }}
+                                exit={{ opacity: 0 }}
+                                transition={{ duration: 0.35 }}
+                            >
+                                <FormationsLoader/>
+                            </motion.div>
+                        ) : (
+                            <motion.div
+                                key="content"
+                                initial={{ opacity: 0, y: 10 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                transition={{
+                                    duration: 0.5,
+                                    ease: [ 0.22, 1, 0.36, 1 ]
+                                }}
+                            >
+                                <FormationsSlider formations={formations} />
+                            </motion.div>
+                        )}
+                    </AnimatePresence>
+                    {/* { !loading && 
                         <FormationsSlider
                             formations={formations}
                         />
                     }
                     {
                         loading && <FormationsLoader/>
-                    }
+                    } */}
                 </div>
                 <Link href="/formations">
                     <button>Voir toute les formations</button>
