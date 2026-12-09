@@ -647,6 +647,10 @@ footer .actions button {
     height: auto;
 }
 
+.formation-card-reveal {
+    animation: formationCardReveal 0.45s ease both;
+}
+
 /* Le slider reste invisible tant que les images chargent */
 /* .formations-container .formations-content-stage {
     visibility: hidden;

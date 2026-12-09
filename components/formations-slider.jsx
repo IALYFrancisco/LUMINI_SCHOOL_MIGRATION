@@ -1,24 +1,69 @@
 
 /* eslint-disable react/no-unescaped-entities */
 import { Swiper, SwiperSlide } from "swiper/react";
+import { useEffect, useRef } from "react";
 import { Autoplay } from "swiper/modules";
 import Link from "next/link";
 import Image from "next/image";
 import "swiper/css";
 
 export function FormationsSlider({ formations, loading }) {
-    const skeletons = Array.from({ length: 6 });
+    const swiperRef = useRef(null);
+
+    useEffect(() => {
+        const swiper = swiperRef.current;
+
+        if (!swiper || swiper.destroyed) return;
+
+        swiper.update();
+
+        if (loading || formations.length <= 1) {
+            swiper.autoplay?.stop();
+        } else {
+            swiper.autoplay?.start();
+        }
+    }, [loading, formations.length]);
 
     return (
+        <>
+            <div
+                className="prev"
+                onClick={() => swiperRef.current?.slidePrev()}
+            >
+                <Image
+                    src="/images/chevron.png"
+                    alt="Formation précédente"
+                    width={30}
+                    height={30}
+                    priority
+                />
+            </div>
+
+            <div
+                className="next"
+                onClick={() => swiperRef.current?.slideNext()}
+            >
+                <Image
+                    src="/images/chevron.png"
+                    alt="Formation suivante"
+                    width={30}
+                height={30}
+                priority
+            />
+        </div>
+
         <Swiper
-            autoplay={
-                !loading && formations.length > 1
-                    ? {
-                        delay: 3000,
-                        disableOnInteraction: false
-                    }
-                    : false
-            }
+            onSwiper={(swiper) => {
+                swiperRef.current = swiper;
+
+                if (loading) {
+                    swiper.autoplay?.stop();
+                }
+            }}
+            autoplay={{
+                delay: 3000,
+                disableOnInteraction: false
+            }}
             loop={!loading && formations.length > 5}
             spaceBetween={30}
             slidesPerView={5}
@@ -32,7 +77,7 @@ export function FormationsSlider({ formations, loading }) {
             }}
         >
             {loading ? (
-                skeletons.map((_, index) => (
+                Array.from({ length: 6 }).map((_, index) => (
                     <SwiperSlide key={`skeleton-${index}`}>
                         <div className="card-skeleton">
                             <div className="card-skeleton-shimmer" />
@@ -42,7 +87,7 @@ export function FormationsSlider({ formations, loading }) {
             ) : (
                 formations.map((formation) => (
                     <SwiperSlide key={formation._id}>
-                        <div className="card">
+                        <div className="card formation-card-reveal">
                             <div className="formation-image">
                                 <Image
                                     src={
@@ -74,5 +119,6 @@ export function FormationsSlider({ formations, loading }) {
                 ))
             )}
         </Swiper>
+        </>
     );
 }
