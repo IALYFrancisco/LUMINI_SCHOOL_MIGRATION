@@ -25,9 +25,9 @@ export function Formations() {
         .catch((error) => {
             console.error("Erreur chargement formations :", error);
         })
-        .finally(() => {
-            setLoading(false);
-        });
+        // .finally(() => {
+        //     setLoading(false);
+        // });
     }, []);
 
     return (

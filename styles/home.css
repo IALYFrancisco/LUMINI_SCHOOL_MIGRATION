@@ -640,8 +640,6 @@ footer .actions button {
     min-width: 0;
 }
 
-/* Skeleton global */
-
 .formations-container .card-skeleton {
     position: relative;
     width: 100%;
@@ -651,27 +649,37 @@ footer .actions button {
     box-shadow:
         3px 3px 10px rgba(220, 220, 220, 0.524),
         -3px -3px 10px rgba(128, 128, 128, 0.524);
-    background: #d4d4d4;
+    background: var(--secondary);
 }
-
-/* Shimmer */
 
 .formations-container .card-skeleton-shimmer {
     position: absolute;
     top: 0;
-    left: 0;
+    left: -50%;
     width: 50%;
     height: 100%;
     pointer-events: none;
 
     background: linear-gradient(
         90deg,
-        transparent 0%,
-        rgba(255, 255, 255, 0.25) 30%,
-        rgba(255, 255, 255, 0.75) 50%,
-        rgba(255, 255, 255, 0.25) 70%,
-        transparent 100%
+        transparent,
+        rgba(255, 255, 255, 0.25),
+        rgba(255, 255, 255, 0.75),
+        rgba(255, 255, 255, 0.25),
+        transparent
     );
+
+    animation: formations-shimmer 1.6s linear infinite;
+}
+
+@keyframes formations-shimmer {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(300%);
+    }
 }
 
 .formations-container .cards-container {

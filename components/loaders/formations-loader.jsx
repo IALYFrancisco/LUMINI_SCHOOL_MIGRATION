@@ -17,19 +17,9 @@ export function FormationsLoader() {
         >
             {Array.from({ length: 6 }).map((_, index) => (
                 <SwiperSlide key={index}>
-                    <div className="card-skeleton">
-                        <motion.div
-                            className="card-skeleton-shimmer"
-                            animate={{
-                                x: ["-100%", "200%"]
-                            }}
-                            transition={{
-                                duration: 1.6,
-                                repeat: Infinity,
-                                ease: "linear"
-                            }}
-                        />
-                    </div>
+                    <motion.div className="card-skeleton">
+                        <div className="card-skeleton-shimmer" />
+                    </motion.div>
                 </SwiperSlide>
             ))}
         </Swiper>
