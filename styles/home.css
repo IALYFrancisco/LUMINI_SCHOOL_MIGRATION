@@ -659,10 +659,6 @@ footer .actions button {
     height: 300px;
 }
 
-/* .formations-container .cards-container .swiper-slide {
-    height: auto;
-} */
-
 /* Skeleton de chargement */
 .formations-container .card-skeleton {
     position: relative;
@@ -785,22 +781,6 @@ footer .actions button {
         display: block;
     }
 }
-
-/* Apparition des vraies cartes : fondu uniquement */
-/* .formation-card-reveal {
-    opacity: 0;
-    animation: formationCardFade 0.45s ease forwards;
-}
-
-@keyframes formationCardFade {
-    from {
-        opacity: 0;
-    }
-
-    to {
-        opacity: 1;
-    }
-} */
 
 /* Fondu d'apparition des vraies cartes */
 .formations-container .formation-card-reveal {
