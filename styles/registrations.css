@@ -1,5 +1,5 @@
 .registrations-container {
-    max-width: 1440px;
+    max-width: 1024px;
     margin: auto;
     padding: 100px;
     color: var(--primary);
@@ -115,4 +115,22 @@
     .registrations-container fieldset {
         width: 100%;
     }
+}
+
+/* ---------------------------------- */
+
+.registrations-container h1 {
+    margin-bottom: 20px;
+}
+
+.registrations-container .badges {
+    display: flex;
+    column-gap: 8px;
+}
+
+.registrations-container .badges span {
+    color: var(--thirdly);
+    background-color: var(--primary);
+    padding: 8px 14px;
+    border-radius: 60px;
 }

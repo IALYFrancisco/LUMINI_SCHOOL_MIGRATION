@@ -620,6 +620,86 @@ footer .actions button {
     font-size: 15px;
 }
 
+
+/* Les deux stages occupent la même cellule */
+.formations-container .cards-container {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 25px 0;
+    overflow: hidden;
+}
+
+/* Skeleton et slider se superposent */
+.formations-container .formations-stage {
+    grid-area: 1 / 1;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Swiper doit occuper toute la largeur disponible */
+.formations-container .cards-container .swiper {
+    width: 100%;
+    min-width: 0;
+}
+
+.formations-container .cards-container .swiper-slide {
+    height: auto;
+}
+
+/* Le slider reste invisible tant que les images chargent */
+/* .formations-container .formations-content-stage {
+    visibility: hidden;
+} */
+
+/* Dès que les images sont prêtes, le slider devient visible */
+/* .formations-container .cards-container.content-ready
+.formations-content-stage {
+    visibility: visible;
+} */
+
+.formations-container .card-skeleton {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border: 1px solid var(--primary);
+    box-shadow:
+        3px 3px 10px rgba(220, 220, 220, 0.524),
+        -3px -3px 10px rgba(128, 128, 128, 0.524);
+    background: var(--secondary);
+}
+
+.formations-container .card-skeleton-shimmer {
+    position: absolute;
+    top: 0;
+    left: -50%;
+    width: 50%;
+    height: 100%;
+    pointer-events: none;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.25),
+        rgba(255, 255, 255, 0.75),
+        rgba(255, 255, 255, 0.25),
+        transparent
+    );
+
+    animation: formations-shimmer 1.6s linear infinite;
+}
+
+@keyframes formations-shimmer {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(300%);
+    }
+}
+
 .formations-container .cards-container {
     display: flex;
     width: 100%;
