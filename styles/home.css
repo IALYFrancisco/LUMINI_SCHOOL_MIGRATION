@@ -599,6 +599,7 @@ footer .actions button {
     text-decoration: underline;
 }
 
+
 .formations-container {
     max-width: 1440px;
     margin: auto;
@@ -620,37 +621,49 @@ footer .actions button {
     font-size: 15px;
 }
 
-
-/* Les deux stages occupent la même cellule */
 .formations-container .cards-container {
     display: block;
     width: 100%;
     min-width: 0;
     padding: 25px 0;
     overflow: hidden;
+    box-sizing: border-box;
 }
 
-/* Skeleton et slider se superposent */
-.formations-container .formations-stage {
-    grid-area: 1 / 1;
+.formations-container .formations-slider {
+    position: relative;
     width: 100%;
     min-width: 0;
+    min-height: 325px;
 }
 
-/* Swiper doit occuper toute la largeur disponible */
-.formations-container .cards-container .swiper {
+.formations-container .formations-slider .swiper {
     width: 100%;
     min-width: 0;
+    padding-top: 25px;
+    min-height: 325px;
 }
 
-.formations-container .cards-container .swiper-slide {
+.formations-container .formations-slider .swiper {
+    width: 100%;
+    min-width: 0;
+    padding-top: 25px;
+    min-height: 325px;
+}
+
+.formations-container .formations-slider .swiper-wrapper {
+    min-height: 300px;
+}
+
+.formations-container .formations-slider .swiper-slide {
+    height: 300px;
+}
+
+/* .formations-container .cards-container .swiper-slide {
     height: auto;
-}
+} */
 
-.formation-card-reveal {
-    animation: formationCardReveal 0.45s ease both;
-}
-
+/* Skeleton de chargement */
 .formations-container .card-skeleton {
     position: relative;
     width: 100%;
@@ -693,26 +706,157 @@ footer .actions button {
     }
 }
 
-.formations-container .cards-container {
-    display: flex;
-    width: 100%;
-    padding: 25px 0;
-    overflow: hidden;
+/* Skeleton superposé aux cartes */
+.formations-skeleton-overlay {
+    position: absolute;
+    z-index: 1;
+    top: 25px;
+    left: 0;
+    right: 0;
+    height: 300px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition:
+        opacity 0.45s ease,
+        visibility 0s linear 0.45s;
 }
 
+.formations-skeleton-overlay.is-visible {
+    opacity: 1;
+    visibility: visible;
+
+    transition:
+        opacity 0.45s ease,
+        visibility 0s;
+}
+
+/* 1 carte visible par défaut */
+.formations-skeleton-overlay .card-skeleton:nth-child(n + 2) {
+    display: none;
+}
+
+/* 2 cartes */
+@media (min-width: 460px) {
+    .formations-skeleton-overlay {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .formations-skeleton-overlay .card-skeleton:nth-child(2) {
+        display: block;
+    }
+}
+
+/* 3 cartes */
+@media (min-width: 644px) {
+    .formations-skeleton-overlay {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .formations-skeleton-overlay .card-skeleton:nth-child(3) {
+        display: block;
+    }
+}
+
+/* 4 cartes */
+@media (min-width: 1024px) {
+    .formations-skeleton-overlay {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .formations-skeleton-overlay .card-skeleton:nth-child(4) {
+        display: block;
+    }
+}
+
+/* 5 cartes */
+@media (min-width: 1320px) {
+    .formations-skeleton-overlay {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .formations-skeleton-overlay .card-skeleton:nth-child(5) {
+        display: block;
+    }
+}
+
+/* Apparition des vraies cartes : fondu uniquement */
+/* .formation-card-reveal {
+    opacity: 0;
+    animation: formationCardFade 0.45s ease forwards;
+}
+
+@keyframes formationCardFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+} */
+
+/* Fondu d'apparition des vraies cartes */
+.formations-container .formation-card-reveal {
+    opacity: 0;
+    animation: formationCardFade 0.5s ease forwards;
+}
+
+@keyframes formationCardFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Fondu de disparition du skeleton */
+.formations-container .formations-skeleton-overlay {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition:
+        opacity 0.5s ease,
+        visibility 0s linear 0.5s;
+}
+
+.formations-container .formations-skeleton-overlay.is-visible {
+    opacity: 1;
+    visibility: visible;
+
+    transition:
+        opacity 0.5s ease,
+        visibility 0s;
+}
+
+/* Cartes de formation */
 .formations-container .card {
     min-width: 200px;
     height: 300px;
-    box-shadow: 3px 3px 10px rgba(220, 220, 220, 0.524), -3px -3px 10px rgba(128, 128, 128, 0.524);
+
+    box-shadow:
+        3px 3px 10px rgba(220, 220, 220, 0.524),
+        -3px -3px 10px rgba(128, 128, 128, 0.524);
+
     border: 1px solid var(--primary);
     position: relative;
     cursor: pointer;
-    transition: .3s;
+    transition: 0.3s;
 }
 
+/* Effet au survol conservé */
 .formations-container .card:hover {
     transform: translateY(-10px);
-    transition: .3s;
+    transition: 0.3s;
 }
 
 .formations-container .card .formation-infos {
@@ -730,6 +874,7 @@ footer .actions button {
     font-size: 11px;
     margin-top: 10px;
     width: 100%;
+
     display: -webkit-box;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
@@ -765,26 +910,29 @@ footer .actions button {
     margin-top: 25px;
 }
 
-.formations-container .swiper {
-    padding-top: 25px;
-}
-
 .formations-container > a button {
     background-color: var(--primary);
     color: var(--secondary);
 }
 
-.prev, .next {
+/* Flèches de navigation : conservées */
+.prev,
+.next {
     position: absolute;
     z-index: 2;
     width: 50px;
     height: 50px;
     border-radius: 50%;
     background-color: var(--fourth);
+
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 3px 3px 10px rgba(44, 39, 39, 0.288), -3px -3px 10px rgba(44, 39, 39, 0.288);
+
+    box-shadow:
+        3px 3px 10px rgba(44, 39, 39, 0.288),
+        -3px -3px 10px rgba(44, 39, 39, 0.288);
+
     top: 50%;
     cursor: pointer;
 }
@@ -807,12 +955,14 @@ footer .actions button {
     margin-right: 5px;
 }
 
-.prev:active, .next:active {
-    transform: scale(.8);
-    transition: .3s;
+.prev:active,
+.next:active {
+    transform: scale(0.8);
+    transition: 0.3s;
 }
 
-.prev img, .next img {
+.prev img,
+.next img {
     width: 30px;
     height: auto;
 }

@@ -50,75 +50,83 @@ export function FormationsSlider({ formations, loading }) {
                 height={30}
                 priority
             />
-        </div>
+            </div>
 
-        <Swiper
-            onSwiper={(swiper) => {
-                swiperRef.current = swiper;
-
-                if (loading) {
-                    swiper.autoplay?.stop();
-                }
-            }}
-            autoplay={{
-                delay: 3000,
-                disableOnInteraction: false
-            }}
-            loop={!loading && formations.length > 5}
-            spaceBetween={30}
-            slidesPerView={5}
-            modules={[Autoplay]}
-            breakpoints={{
-                0: { slidesPerView: 1 },
-                460: { slidesPerView: 2 },
-                644: { slidesPerView: 3 },
-                1024: { slidesPerView: 4 },
-                1320: { slidesPerView: 5 }
-            }}
-        >
-            {loading ? (
-                Array.from({ length: 6 }).map((_, index) => (
-                    <SwiperSlide key={`skeleton-${index}`}>
-                        <div className="card-skeleton">
+            <div className="formations-slider">
+                {/* Skeleton qui disparaît en fondu */}
+                <div
+                    className={`formations-skeleton-overlay ${
+                        loading ? "is-visible" : ""
+                    }`}
+                    aria-hidden="true"
+                >
+                    {Array.from({ length: 5 }).map((_, index) => (
+                        <div
+                            className="card-skeleton"
+                            key={`skeleton-${index}`}
+                        >
                             <div className="card-skeleton-shimmer" />
                         </div>
-                    </SwiperSlide>
-                ))
-            ) : (
-                formations.map((formation) => (
-                    <SwiperSlide key={formation._id}>
-                        <div className="card formation-card-reveal">
-                            <div className="formation-image">
-                                <Image
-                                    src={
-                                        formation.image.startsWith("http")
-                                            ? formation.image
-                                            : `${process.env.NEXT_PUBLIC_API_BASE_URL}/${formation.image}`
-                                    }
-                                    alt={formation.title}
-                                    width={500}
-                                    height={500}
-                                    unoptimized={
-                                        process.env.NEXT_PUBLIC_NODE_ENV === "development"
-                                    }
-                                />
-                            </div>
+                    ))}
+                </div>
 
-                            <div className="formation-infos">
-                                <h4>{formation.title}</h4>
-                                <p>{formation.description}</p>
+                <Swiper
+                    onSwiper={(swiper) => {
+                        swiperRef.current = swiper;
+                    }}
+                    autoplay={{
+                        delay: 3000,
+                        disableOnInteraction: false
+                    }}
+                    loop={!loading && formations.length > 5}
+                    spaceBetween={30}
+                    slidesPerView={5}
+                    modules={[Autoplay]}
+                    breakpoints={{
+                        0: { slidesPerView: 1 },
+                        460: { slidesPerView: 2 },
+                        644: { slidesPerView: 3 },
+                        1024: { slidesPerView: 4 },
+                        1320: { slidesPerView: 5 }
+                    }}
+                >
+                    {formations.map((formation) => (
+                        <SwiperSlide key={formation._id}>
+                            <div
+                                className="card formation-card-reveal"
+                                data-formation-id={formation._id}
+                            >
+                                <div className="formation-image">
+                                    <Image
+                                        src={
+                                            formation.image.startsWith("http")
+                                                ? formation.image
+                                                : `${process.env.NEXT_PUBLIC_API_BASE_URL}/${formation.image}`
+                                        }
+                                        alt={formation.title}
+                                        width={500}
+                                        height={500}
+                                        unoptimized={
+                                            process.env.NEXT_PUBLIC_NODE_ENV === "development"
+                                        }
+                                    />
+                                </div>
 
-                                <Link
-                                    href={`/registrations/formation/${formation._id}`}
-                                >
-                                    <button>S'inscrire</button>
-                                </Link>
+                                <div className="formation-infos">
+                                    <h4>{formation.title}</h4>
+                                    <p>{formation.description}</p>
+
+                                    <Link
+                                        href={`/registrations/formation/${formation._id}`}
+                                    >
+                                        <button>S'inscrire</button>
+                                    </Link>
+                                </div>
                             </div>
-                        </div>
-                    </SwiperSlide>
-                ))
-            )}
-        </Swiper>
+                        </SwiperSlide>
+                    ))}
+                </Swiper>
+            </div>
         </>
     );
 }
