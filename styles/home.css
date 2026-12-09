@@ -648,15 +648,15 @@ footer .actions button {
 }
 
 /* Le slider reste invisible tant que les images chargent */
-.formations-container .formations-content-stage {
+/* .formations-container .formations-content-stage {
     visibility: hidden;
-}
+} */
 
 /* Dès que les images sont prêtes, le slider devient visible */
-.formations-container .cards-container.content-ready
+/* .formations-container .cards-container.content-ready
 .formations-content-stage {
     visibility: visible;
-}
+} */
 
 .formations-container .card-skeleton {
     position: relative;
