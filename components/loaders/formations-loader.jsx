@@ -1,6 +1,5 @@
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import { motion } from "motion/react";
 
 export function FormationsLoader() {
     return (
@@ -17,9 +16,9 @@ export function FormationsLoader() {
         >
             {Array.from({ length: 6 }).map((_, index) => (
                 <SwiperSlide key={index}>
-                    <motion.div className="card-skeleton">
+                    <div className="card-skeleton">
                         <div className="card-skeleton-shimmer" />
-                    </motion.div>
+                    </div>
                 </SwiperSlide>
             ))}
         </Swiper>

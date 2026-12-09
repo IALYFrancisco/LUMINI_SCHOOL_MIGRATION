@@ -621,23 +621,41 @@ footer .actions button {
 }
 
 
-/* Wrapper Motion : garde Swiper à 100% de largeur */
-
+/* Les deux stages occupent la même cellule */
 .formations-container .cards-container {
-    display: flex;
+    display: block;
     width: 100%;
+    min-width: 0;
+    padding: 25px 0;
     overflow: hidden;
 }
 
+/* Skeleton et slider se superposent */
 .formations-container .formations-stage {
-    flex: 0 0 100%;
+    grid-area: 1 / 1;
     width: 100%;
     min-width: 0;
 }
 
-.formations-container .formations-stage .swiper {
+/* Swiper doit occuper toute la largeur disponible */
+.formations-container .cards-container .swiper {
     width: 100%;
     min-width: 0;
+}
+
+.formations-container .cards-container .swiper-slide {
+    height: auto;
+}
+
+/* Le slider reste invisible tant que les images chargent */
+.formations-container .formations-content-stage {
+    visibility: hidden;
+}
+
+/* Dès que les images sont prêtes, le slider devient visible */
+.formations-container .cards-container.content-ready
+.formations-content-stage {
+    visibility: visible;
 }
 
 .formations-container .card-skeleton {

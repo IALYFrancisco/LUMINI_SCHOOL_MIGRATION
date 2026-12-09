@@ -1,12 +1,10 @@
 
 /* eslint-disable react/no-unescaped-entities */
 import { useState, useEffect } from "react";
-import { AnimatePresence, motion } from "motion/react";
 import { FormationsSlider } from "./formations-slider";
 import axios from "axios";
 import Link from "next/link";
 import "swiper/css";
-import { FormationsLoader } from "./loaders/formations-loader";
 
 export function Formations() {
     const [formations, setFormations] = useState([]);
@@ -19,7 +17,7 @@ export function Formations() {
         )
         .then((response) => {
             setFormations(
-                response.data.filter(f => f.published === true)
+                response.data.filter((formation) => formation.published === true)
             );
         })
         .catch((error) => {
@@ -33,7 +31,6 @@ export function Formations() {
     return (
         <section id="demo-formations">
             <section className="formations-container">
-
                 <div className="head">
                     <h2>Jetez un coup d'oeil à nos formations</h2>
                     <p>
@@ -45,41 +42,15 @@ export function Formations() {
                 </div>
 
                 <div className="cards-container">
-                    <AnimatePresence mode="wait" initial={false}>
-                        {loading ? (
-                            <motion.div
-                                key="formations-loader"
-                                className="formations-stage"
-                                initial={{ opacity: 0 }}
-                                animate={{ opacity: 1 }}
-                                exit={{ opacity: 0 }}
-                                transition={{ duration: 0.3 }}
-                            >
-                                <FormationsLoader />
-                            </motion.div>
-                        ) : (
-                            <motion.div
-                                key="formations-content"
-                                className="formations-stage"
-                                initial={{ opacity: 0, y: 8 }}
-                                animate={{ opacity: 1, y: 0 }}
-                                transition={{
-                                    duration: 0.45,
-                                    ease: [0.22, 1, 0.36, 1]
-                                }}
-                            >
-                                <FormationsSlider
-                                    formations={formations}
-                                />
-                            </motion.div>
-                        )}
-                    </AnimatePresence>
+                    <FormationsSlider
+                        formations={formations}
+                        loading={loading}
+                    />
                 </div>
 
                 <Link href="/formations">
                     <button>Voir toute les formations</button>
                 </Link>
-
             </section>
         </section>
     );
