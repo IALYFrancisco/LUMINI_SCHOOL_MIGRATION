@@ -18,31 +18,3 @@
         background-color: #c4c4c4;
     }
 }
-
-/* Styles ajoutés récement */
-
-/* .card-skeleton {
-    position: relative;
-    width: 100%;
-    height: 390px;
-    overflow: hidden;
-    border-radius: 12px;
-    background-color: #e9e9e9;
-}
-
-.card-skeleton-shimmer {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 50%;
-    height: 100%;
-    pointer-events: none;
-    background-color: linear-gradient(
-        90deg,
-        transparent 0%,
-        rgba(255, 255, 255, 0.25) 30%,
-        rgba(255, 255, 255, 0.75) 50%,
-        rgba(255, 255, 255, 0.25) 70%,
-        transparent 100%
-    );
-} */
