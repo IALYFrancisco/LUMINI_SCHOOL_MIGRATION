@@ -165,7 +165,9 @@ export default function Registrations({ formation: initialFormation }) {
                     </section>
                 }
                 {/* overlay et modal pour la connexion à une compte LUMINI School */}
-                <div onClick={ () => { toggleInfosOverlay ? setToggleInfosOverlay(false) : setToggleInfosOverlay(true); resetInfo(); setUserIsSure(false)} } className={ toggleInfosOverlay ? "infos-overlay active" : "infos-overlay" }>
+                <div onClick={ () => { toggleInfosOverlay ? setToggleInfosOverlay(false) : setToggleInfosOverlay(true); 
+                    // resetInfo()
+                    } } className={ toggleInfosOverlay ? "infos-overlay active" : "infos-overlay" }>
                 </div>
             </>
     )
