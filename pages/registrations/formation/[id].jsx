@@ -44,12 +44,12 @@ export default function Registrations({ formation: initialFormation }) {
     const { user, setUser } = useAuth()
     const [formation, setFormation] = useState(initialFormation)
     const [loading, setLoading] = useState(!initialFormation)
-    const [registrationLoading, setRegistrationLoading] = useState(false)
     const { id } = router.query
 
     const _formation = { _id: id }
 
     var [ toggleInfosOverlay, setToggleInfosOverlay ] = useState(false)
+    var [ loginLoading, setLoginLoading ] = useState(false)
 
     const Login = async (data) => {
         // try{
