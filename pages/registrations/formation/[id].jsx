@@ -137,7 +137,14 @@ export default function Registrations({ formation: initialFormation }) {
                                     <li className="details-element">
                                         <h2>Durée de la formation :</h2>
                                     </li>
+                                    <li className="details-element">
+                                        <h2>Frais à payer :</h2>
+                                    </li>
+                                    <li className="details-element">
+                                        <h2>L'endroit où se déroule la formation :</h2>
+                                    </li>
                                 </ul>
+                                <button>S'incrire à cette formation</button>
                             </>
                         ) }
                     </section>
