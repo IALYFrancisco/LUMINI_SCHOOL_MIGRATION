@@ -86,7 +86,10 @@ export default function Registrations({ formation: initialFormation }) {
     // }
 
     const Register = async () => {
-        
+        try{
+            if (!user) return toast.info("Vous devez vous connecter à votre compte LUMINI School pour effectuer des actions d'inscription.")
+        }
+        catch{}
     }
 
     useEffect(()=>{
