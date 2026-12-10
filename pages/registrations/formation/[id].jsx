@@ -108,18 +108,24 @@ export default function Registrations({ formation: initialFormation }) {
                                 <span key={f._id}>
                                     <h1>Détails de la formation <span className="title">"{f.title}"</span></h1>
                                     <div className="badges">
-                                        <span className="location" title="Lieu de la formation">
-                                            <Image width={24} height={24} src="/images/pin.png" alt="location" priority/>
-                                            {f.coursePlace}
-                                        </span>
-                                        <span className="duration" title="Durée">
-                                            <Image width={24} height={24} src="/images/calendar.png" alt="location" priority/>
-                                            5 jours
-                                        </span>
-                                        <span className="coursePrice" title="Frais de formation">
-                                            <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
-                                            {f.coursePrice}
-                                        </span>
+                                        <a href="#location">
+                                            <span className="location" title="Lieu de la formation">
+                                                <Image width={24} height={24} src="/images/pin.png" alt="location" priority/>
+                                                {f.coursePlace}
+                                            </span>
+                                        </a>
+                                        <a href="#duration">
+                                            <span className="duration" title="Durée">
+                                                <Image width={24} height={24} src="/images/calendar.png" alt="location" priority/>
+                                                5 jours
+                                            </span>
+                                        </a>
+                                        <a href="#coursePrice">
+                                            <span className="coursePrice" title="Frais de formation">
+                                                <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
+                                                {f.coursePrice}
+                                            </span>
+                                        </a>
                                     </div>
                                     <button>S'incrire à cette formation</button>
                                     <hr />
@@ -134,13 +140,13 @@ export default function Registrations({ formation: initialFormation }) {
                                     <li className="details-element">
                                         <h2>Les modules à traiter :</h2>
                                     </li>
-                                    <li className="details-element">
+                                    <li className="details-element" id="duration">
                                         <h2>Durée de la formation :</h2>
                                     </li>
-                                    <li className="details-element">
+                                    <li className="details-element" id="coursePrice">
                                         <h2>Frais à payer :</h2>
                                     </li>
-                                    <li className="details-element">
+                                    <li className="details-element" id="location">
                                         <h2>L'endroit où se déroule la formation :</h2>
                                     </li>
                                 </ul>
