@@ -125,6 +125,7 @@ export default function Registrations({ formation: initialFormation }) {
     const Register = async () => {
         try{
             if (!user) return setToggleInfosOverlay(true)
+            setRegistrationLoading(true)
         }
         catch{}
     }
