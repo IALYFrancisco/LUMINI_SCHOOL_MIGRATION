@@ -64,5 +64,11 @@
 }
 
 .registrations-container hr {
-    margin: 30px 0;
+    margin: 40px 0;
+}
+
+.formation-details {
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
 }

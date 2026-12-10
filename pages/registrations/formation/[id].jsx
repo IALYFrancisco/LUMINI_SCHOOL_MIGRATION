@@ -104,25 +104,41 @@ export default function Registrations({ formation: initialFormation }) {
                 { formation &&
                     <section className="registrations-container">
                         { formation.map(f =>
-                            <span key={f._id}>
-                                <h1>Détails de la formation <span className="title">"{f.title}"</span></h1>
-                                <div className="badges">
-                                    <span className="location" title="Lieu de la formation">
-                                        <Image width={24} height={24} src="/images/pin.png" alt="location" priority/>
-                                        Anjanahary ( Gamo )
-                                    </span>
-                                    <span className="duration" title="Durée">
-                                        <Image width={24} height={24} src="/images/calendar.png" alt="location" priority/>
-                                        5 jours
-                                    </span>
-                                    <span className="coursePrice" title="Frais de formation">
-                                        <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
-                                        28 000 Ar
-                                    </span>
-                                </div>
-                                <button>S'incrire à cette formation</button>
-                                <hr />
-                            </span>
+                            <>
+                                <span key={f._id}>
+                                    <h1>Détails de la formation <span className="title">"{f.title}"</span></h1>
+                                    <div className="badges">
+                                        <span className="location" title="Lieu de la formation">
+                                            <Image width={24} height={24} src="/images/pin.png" alt="location" priority/>
+                                            Anjanahary ( Gamo )
+                                        </span>
+                                        <span className="duration" title="Durée">
+                                            <Image width={24} height={24} src="/images/calendar.png" alt="location" priority/>
+                                            5 jours
+                                        </span>
+                                        <span className="coursePrice" title="Frais de formation">
+                                            <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
+                                            28 000 Ar
+                                        </span>
+                                    </div>
+                                    <button>S'incrire à cette formation</button>
+                                    <hr />
+                                </span>
+                                <ul className="formation-details">
+                                    <li className="details-element">
+                                        <h2>Titre de la formation : <span className="title">"{f.title}"</span></h2>
+                                    </li>
+                                    <li className="details-element">
+                                        <h2>Prérequis :</h2>
+                                    </li>
+                                    <li className="details-element">
+                                        <h2>Les modules à traiter :</h2>
+                                    </li>
+                                    <li className="details-element">
+                                        <h2>Durée de la formation :</h2>
+                                    </li>
+                                </ul>
+                            </>
                         ) }
                     </section>
                 }
