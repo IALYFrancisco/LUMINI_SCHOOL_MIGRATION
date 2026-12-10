@@ -110,7 +110,7 @@ export default function Registrations({ formation: initialFormation }) {
                                     <div className="badges">
                                         <span className="location" title="Lieu de la formation">
                                             <Image width={24} height={24} src="/images/pin.png" alt="location" priority/>
-                                            Anjanahary ( Gamo )
+                                            {f.coursePlace}
                                         </span>
                                         <span className="duration" title="Durée">
                                             <Image width={24} height={24} src="/images/calendar.png" alt="location" priority/>
@@ -118,7 +118,7 @@ export default function Registrations({ formation: initialFormation }) {
                                         </span>
                                         <span className="coursePrice" title="Frais de formation">
                                             <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
-                                            28 000 Ar
+                                            {f.coursePrice}
                                         </span>
                                     </div>
                                     <button>S'incrire à cette formation</button>
