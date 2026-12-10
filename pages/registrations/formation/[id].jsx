@@ -85,6 +85,10 @@ export default function Registrations({ formation: initialFormation }) {
     //     }
     // }
 
+    const Register = async () => {
+        
+    }
+
     useEffect(()=>{
         if(!initialFormation && id){
             axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/formation/get?_id=${id}`)
