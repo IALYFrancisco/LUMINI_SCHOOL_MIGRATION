@@ -51,7 +51,7 @@ export default function Registrations({ formation: initialFormation }) {
 
     var [ toggleInfosOverlay, setToggleInfosOverlay ] = useState(false)
 
-    var Login = async (data) => {
+    const Login = async (data) => {
         // try{
         //     setLoginLoading(true)
         //     const user = {
@@ -202,7 +202,7 @@ export default function Registrations({ formation: initialFormation }) {
                     // resetInfo()
                     } } className={ toggleInfosOverlay ? "infos-overlay active" : "infos-overlay" }>
                 </div>
-                <form className={ toggleInfosOverlay ? "infos-modal active" : "infos-modal" } onSubmit={handleSubmitDeleteAccount(deleteAccount)}>
+                <form className={ toggleInfosOverlay ? "infos-modal active" : "infos-modal" } onSubmit={handleSubmit(Login)}>
                     <span className='close-infos-overlay' onClick={()=>{setToggleInfosOverlay(false);setUserIsSure(false)}}>
                         <Image src="/images/close.png" width={50} height={50} alt="close" priority />
                     </span>
@@ -210,15 +210,12 @@ export default function Registrations({ formation: initialFormation }) {
                     <div className="message">
                         <p>Attention ! Cette action est irréversible. <br/> <span className="red">Etes-vous sûr de vouloir supprimer votre compte ?</span> Cela entraînera la suppression totale de vos données sur LUMINI School, y compris votre compte, vos inscriptions, etc</p>
                     </div>
-                    { userIsSure &&
-                        <div className="element">
-                            <label>Votre mot de passe :</label>
-                            <input type="password" id="" placeholder='Saisissez votre mot de passe' { ...registerDeleteAccount('deleteAccountPassword') } required/>
-                        </div>
-                    }
+                    <div className="element">
+                        <label>Votre mot de passe :</label>
+                        <input type="password" id="" placeholder='Saisissez votre mot de passe' { ...register('password') } required/>
+                    </div>
                     <div className="infos-modal-actions">
-                        <button type='button' onClick={()=> {setToggleInfosOverlay(false); setUserIsSure(false); resetDeleteAccount({ password: null })}}>Non, annuler</button>
-                        <button type={ userIsSure ? "submit" : "button"} onClick={()=>setUserIsSure(true)}>{ userIsSure ? "Soumettre" : "Oui, j'en suis sûr" }</button>
+                        <button type="submit">Oui, j'en suis sûr</button>
                     </div>
             </form>
         </>
