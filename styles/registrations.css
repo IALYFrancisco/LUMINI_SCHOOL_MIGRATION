@@ -9,6 +9,15 @@
     color: var(--fourth);
 }
 
+.form-span {
+    color: var(--fourth);
+    font-weight: bold;
+}
+
+#registration-form {
+    margin-top: 0;
+}
+
 @media only screen and (max-width: 1024px) {
     .registrations-container {
         padding: 50px;

@@ -200,13 +200,13 @@ export default function Registrations({ formation: initialFormation }) {
                 {/* overlay et modal pour la connexion à une compte LUMINI School */}
                 <div onClick={ () => { toggleInfosOverlay ? setToggleInfosOverlay(false) : setToggleInfosOverlay(true);reset()} } className={ toggleInfosOverlay ? "infos-overlay active" : "infos-overlay" }>
                 </div>
-                <form className={ toggleInfosOverlay ? "infos-modal active" : "infos-modal" } onSubmit={handleSubmit(Login)}>
+                <form id="registration-form" className={ toggleInfosOverlay ? "infos-modal active" : "infos-modal" } onSubmit={handleSubmit(Login)}>
                     <span className='close-infos-overlay' onClick={()=>{setToggleInfosOverlay(false);reset()}}>
                         <Image src="/images/close.png" width={50} height={50} alt="close" priority />
                     </span>
                     <h3>Connexion à votre compte :</h3>
                     <div className="message">
-                        <p>Vous devez vous connecter à votre compte LUMINI School pour effectuer des actions d'inscription à une formation.</p>
+                        <p>Vous devez vous connecter à votre compte <span className="form-span">LUMINI School</span> pour effectuer des actions d'inscription à une formation.</p>
                     </div>
                     <div className="element">
                         <label for="email">Votre adresse email :</label>
