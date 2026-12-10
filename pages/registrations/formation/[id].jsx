@@ -51,41 +51,38 @@ export default function Registrations({ formation: initialFormation }) {
 
     var [ toggleInfosOverlay, setToggleInfosOverlay ] = useState(false)
 
-    var _handleSubmit = async (data) => {
-            try{
-    
-                setLoginLoading(true)
-    
-                const user = {
-                    email: data.email,
-                    password: data.password
-                }
-    
-                await axios.post(`${process.env.NEXT_PUBLIC_API_BASE_URL}/authentication/login`,
-                    user,
-                    { withCredentials: true }
-                )
-                .then( async ()=>{
-                    await axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/user/informations`, {withCredentials: true})
-                        .then((response)=> {
-                            setUser(response.data)
-                            reset()
-                        })
-                        .catch(()=>setUser(null))
-                        .finally(()=> {setLoading(false); setLoginLoading(false)})
-                })
-            }
-            catch(err){
-                setLoading(false)
-                setLoginLoading(false)
-                if(err.status === 401){
-                    toast.error("Email ou mot de passe incorrecte.")
-                }
-                if(err.status === 500){
-                    toast.error("Erreur de connexion, veuillez réessayer plus tard.")
-                }
-            }
-        }
+    var Login = async (data) => {
+        // try{
+        //     setLoginLoading(true)
+        //     const user = {
+        //         email: data.email,
+        //         password: data.password
+        //     }    
+        //     await axios.post(`${process.env.NEXT_PUBLIC_API_BASE_URL}/authentication/login`,
+        //         user,
+        //         { withCredentials: true }
+        //     )
+        //     .then( async ()=>{
+        //         await axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/user/informations`, {withCredentials: true})
+        //             .then((response)=> {
+        //                 setUser(response.data)
+        //                 reset()
+        //             })
+        //             .catch(()=>setUser(null))
+        //             .finally(()=> {setLoading(false); setLoginLoading(false)})
+        //     })
+        // }
+        // catch(err){
+        //     setLoading(false)
+        //     setLoginLoading(false)
+        //     if(err.status === 401){
+        //         toast.error("Email ou mot de passe incorrecte.")
+        //     }
+        //     if(err.status === 500){
+        //         toast.error("Erreur de connexion, veuillez réessayer plus tard.")
+        //     }
+        // }
+    }
 
     // const _handleSubmit = async (data) => {
     //     try{
