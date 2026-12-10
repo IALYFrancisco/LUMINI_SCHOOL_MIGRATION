@@ -206,9 +206,9 @@ export default function Registrations({ formation: initialFormation }) {
                     <span className='close-infos-overlay' onClick={()=>{setToggleInfosOverlay(false);setUserIsSure(false)}}>
                         <Image src="/images/close.png" width={50} height={50} alt="close" priority />
                     </span>
-                    <h3>Suppression de compte</h3>
+                    <h3>Connexion à votre compte :</h3>
                     <div className="message">
-                        <p>Attention ! Cette action est irréversible. <br/> <span className="red">Etes-vous sûr de vouloir supprimer votre compte ?</span> Cela entraînera la suppression totale de vos données sur LUMINI School, y compris votre compte, vos inscriptions, etc</p>
+                        <p>Vous devez vous connecter à votre compte LUMINI School pour effectuer des actions d'inscription à une formation.</p>
                     </div>
                     <div className="element">
                         <label>Votre mot de passe :</label>
