@@ -165,7 +165,7 @@ export default function Registrations({ formation: initialFormation }) {
                                         <a href="#coursePrice">
                                             <span className="coursePrice" title="Frais de formation">
                                                 <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
-                                                {f.coursePrice}
+                                                {f.coursePrice} Ar
                                             </span>
                                         </a>
                                     </div>
