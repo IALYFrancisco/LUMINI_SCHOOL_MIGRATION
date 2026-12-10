@@ -147,4 +147,5 @@
     background-color: var(--fourth);
     color: var(--thirdly);
     margin-top: 30px;
+    font-weight: normal;
 }
