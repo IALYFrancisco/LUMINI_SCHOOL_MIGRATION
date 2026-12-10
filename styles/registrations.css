@@ -142,3 +142,9 @@
     width: 20px;
     height: auto;
 }
+
+.registrations-container button {
+    background-color: var(--fourth);
+    color: var(--thirdly);
+    margin-top: 30px;
+}
