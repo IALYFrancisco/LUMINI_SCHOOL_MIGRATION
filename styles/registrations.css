@@ -5,38 +5,38 @@
     color: var(--primary);
 }
 
-.registrations-container h2 {
+/* .registrations-container h2 {
     margin-bottom: 30px;
-}
+} */
 
 .registrations-container .title {
     color: var(--fourth);
 }
 
-.registrations-container p {
+/* .registrations-container p {
     font-size: 15px;
-}
+} */
 
-.registrations-container p a {
+/* .registrations-container p a {
     text-decoration: underline;
-}
+} */
 
-.registrations-container .colored {
+/* .registrations-container .colored {
     color: red;
-}
+} */
 
-.registrations-container form > div {
+/* .registrations-container form > div {
     display: flex;
     column-gap: 100px;
     margin-top: 60px;
-}
+} */
 
-.registrations-container fieldset {
+/* .registrations-container fieldset {
     width: 50%;
     border: none;
-}
+} */
 
-.registrations-container input {
+/* .registrations-container input {
     width: 100%;
     height: 40px;
     outline: none;
@@ -72,9 +72,9 @@
     margin-top: 10px;
     resize: none;
     height: 225px;
-}
+} */
 
-.registrations-container form button {
+/* .registrations-container form button {
     background-color: var(--primary);
     color: var(--secondary);
     outline: none;
@@ -84,17 +84,17 @@
     background-color: grey;
     transform: none;
     column-gap: 10px;
-}
+} */
 
-.registrations-container form button img {
+/* .registrations-container form button img {
     width: 30px;
-}
+} */
 
-.registrations-container button .loader {
+/* .registrations-container button .loader {
     animation: spinner infinite 3s linear;
     width: 25px;
     height: 25px;
-}
+} */
 
 @media only screen and (max-width: 1024px) {
     .registrations-container {
