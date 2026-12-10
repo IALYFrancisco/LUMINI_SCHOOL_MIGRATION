@@ -134,7 +134,7 @@ export default function Registrations({ formation: initialFormation }) {
                                             </span>
                                         </a>
                                     </div>
-                                    <button>S'incrire à cette formation</button>
+                                    <button onClick={Register}>S'incrire à cette formation</button>
                                     <hr />
                                 </span>
                                 <ul className="formation-details">
@@ -157,7 +157,7 @@ export default function Registrations({ formation: initialFormation }) {
                                         <h2>L'endroit où se déroule la formation :</h2>
                                     </li>
                                 </ul>
-                                <button>S'incrire à cette formation</button>
+                                <button onClick={Register}>S'incrire à cette formation</button>
                             </>
                         ) }
                     </section>
