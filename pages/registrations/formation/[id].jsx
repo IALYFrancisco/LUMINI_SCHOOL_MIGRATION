@@ -9,6 +9,7 @@ import { useRouter } from "next/router"
 import Image from "next/image"
 // import IsAuthenticated from "@/components/isAuthenticated"
 import { toast } from "sonner"
+// import { location } from "@/public/images/pin.png"
 
 // 🔹 Génération des routes statiques
 export async function getStaticPaths() {
@@ -110,12 +111,15 @@ export default function Registrations({ formation: initialFormation }) {
                                 <h1>Détails de la formation <span className="title">"{f.title}"</span></h1>
                                 <div className="badges">
                                     <span className="location" title="Lieu de la formation">
+                                        <Image width={24} height={24} src="/images/pin.png" alt="location" priority/>
                                         Anjanahary ( Gamo )
                                     </span>
                                     <span className="duration" title="Durée">
+                                        <Image width={24} height={24} src="/images/calendar.png" alt="location" priority/>
                                         5 jours
                                     </span>
                                     <span className="coursePrice" title="Frais de formation">
+                                        <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
                                         28 000 Ar
                                     </span>
                                 </div>
