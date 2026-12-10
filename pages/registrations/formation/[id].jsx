@@ -219,7 +219,10 @@ export default function Registrations({ formation: initialFormation }) {
                         <input type="password" id="password" placeholder='Saisissez votre mot de passe' { ...register('password') } required/>
                     </div>
                     <div className="infos-modal-actions">
-                        <button type="submit">Soumettre</button>
+                        <button disabled={loginLoading} type="submit">
+                            Soumettre
+                            { loginLoading && <Image src="/images/spinner.png" alt="chargement spinner" width={50} height={50} priority />}
+                        </button>
                     </div>
             </form>
         </>

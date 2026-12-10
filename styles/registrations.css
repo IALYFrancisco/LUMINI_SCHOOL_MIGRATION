@@ -18,6 +18,17 @@
     margin-top: 0;
 }
 
+#registration-form button:disabled {
+    background-color: grey;
+    transform: none;
+    column-gap: 10px;
+}
+
+#registration-form button img {
+    width: 18px;
+    animation: spinner infinite 3s linear;
+}
+
 @media only screen and (max-width: 1024px) {
     .registrations-container {
         padding: 50px;
