@@ -210,7 +210,7 @@ export default function Registrations({ formation: initialFormation }) {
                     </div>
                     <div className="element">
                         <label for="email">Votre adresse email :</label>
-                        <input type="email" id="email" placeholder='Ex: johndoe@example.com' { ...register('password') } required/>
+                        <input type="email" id="email" placeholder='Ex: johndoe@example.com' { ...register('email') } required/>
                     </div>
                     <div className="element">
                         <label for="password">Votre mot de passe :</label>
