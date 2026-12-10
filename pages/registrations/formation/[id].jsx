@@ -49,6 +49,8 @@ export default function Registrations({ formation: initialFormation }) {
 
     const _formation = { _id: id }
 
+    var [ toggleInfosOverlay, setToggleInfosOverlay ] = useState(false)
+
     // const _handleSubmit = async (data) => {
     //     try{
     //         setRegistrationLoading(true)
@@ -87,7 +89,7 @@ export default function Registrations({ formation: initialFormation }) {
 
     const Register = async () => {
         try{
-            if (!user) return toast.info("Vous devez vous connecter à votre compte LUMINI School pour effectuer des actions d'inscription.")
+            if (!user) return setToggleInfosOverlay(true)
         }
         catch{}
     }
@@ -162,6 +164,9 @@ export default function Registrations({ formation: initialFormation }) {
                         ) }
                     </section>
                 }
+                {/* overlay et modal pour la connexion à une compte LUMINI School */}
+                <div onClick={ () => { toggleInfosOverlay ? setToggleInfosOverlay(false) : setToggleInfosOverlay(true); resetInfo(); setUserIsSure(false)} } className={ toggleInfosOverlay ? "infos-overlay active" : "infos-overlay" }>
+                </div>
             </>
     )
 }
