@@ -203,7 +203,7 @@ export default function Registrations({ formation: initialFormation }) {
                     } } className={ toggleInfosOverlay ? "infos-overlay active" : "infos-overlay" }>
                 </div>
                 <form className={ toggleInfosOverlay ? "infos-modal active" : "infos-modal" } onSubmit={handleSubmit(Login)}>
-                    <span className='close-infos-overlay' onClick={()=>{setToggleInfosOverlay(false);setUserIsSure(false)}}>
+                    <span className='close-infos-overlay' onClick={()=>{setToggleInfosOverlay(false)}}>
                         <Image src="/images/close.png" width={50} height={50} alt="close" priority />
                     </span>
                     <h3>Connexion à votre compte :</h3>
@@ -211,11 +211,15 @@ export default function Registrations({ formation: initialFormation }) {
                         <p>Vous devez vous connecter à votre compte LUMINI School pour effectuer des actions d'inscription à une formation.</p>
                     </div>
                     <div className="element">
-                        <label>Votre mot de passe :</label>
-                        <input type="password" id="" placeholder='Saisissez votre mot de passe' { ...register('password') } required/>
+                        <label for="email">Votre adresse email :</label>
+                        <input type="email" id="email" placeholder='Ex: johndoe@example.com' { ...register('password') } required/>
+                    </div>
+                    <div className="element">
+                        <label for="password">Votre mot de passe :</label>
+                        <input type="password" id="password" placeholder='Saisissez votre mot de passe' { ...register('password') } required/>
                     </div>
                     <div className="infos-modal-actions">
-                        <button type="submit">Oui, j'en suis sûr</button>
+                        <button type="submit">Soumettre</button>
                     </div>
             </form>
         </>
