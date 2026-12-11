@@ -153,9 +153,21 @@ export default function Registrations({ formation: initialFormation }) {
         try{
             if (!user) return setToggleInfosOverlay(true)
             setRegistrationIsLoading(true)
+            await axios.post(
+                `${process.env.NEXT_PUBLIC_API_BASE_URL}/registration/create`,
+                { formation: id },
+                { withCredentials: true }
+            ).then((response) => {
+                if(response.status === 201){
+                  toast.success("Votre inscription a été créée avec succès ✅.")
+                  setUserIsRegisteredOnCurrentFormation(response.setUserIsRegisteredOnCurrentFormation)    
+                }
+            })
         }
-        catch{}
-        // finally{ setRegistrationLoading(false) }
+        catch{
+            toast.error("Erreur de l'inscription à la formation, veuillez réessayer plus tard.")
+        }
+        finally{ setRegistrationIsLoading(false) }
     }
 
     useEffect(()=>{
