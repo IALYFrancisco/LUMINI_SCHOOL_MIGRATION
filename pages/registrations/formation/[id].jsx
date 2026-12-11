@@ -113,42 +113,6 @@ export default function Registrations({ formation: initialFormation }) {
         }
     }, [user, formation])
 
-    // const _handleSubmit = async (data) => {
-    //     try{
-    //         setRegistrationLoading(true)
-    //         const dataToSend = { formation: _formation, userPhoneNumber: data.phoneNumber }
-
-    //         await axios.post(
-    //             `${process.env.NEXT_PUBLIC_API_BASE_URL}/registration/create`,
-    //             dataToSend,
-    //             { withCredentials: true }
-    //         ).then(async ( response ) => {
-
-    //             if(response.status === 201){
-
-    //                 await axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/user/informations`, {withCredentials: true})
-    //                     .then((response)=> {
-    //                         setUser(response.data)
-    //                         reset()
-    //                         router.push('/formations')
-    //                         toast.success("Votre inscription a été créée avec succès ✅.")
-    //                     })
-    //                     .catch(()=>setUser(null))
-                
-    //             }
-
-    //             if(response.status === 204){
-    //                 toast.info("Vous êtes déjà inscrit(e) à cette formation.")
-    //             }
-
-    //         })
-    //     }catch{
-    //         toast.error("Erreur de l'inscription à la formation, veuillez réessayer plus tard.")
-    //     }finally{
-    //         setRegistrationLoading(false)
-    //     }
-    // }
-
     const Register = async () => {
         try{
             if (!user) return setToggleInfosOverlay(true)
