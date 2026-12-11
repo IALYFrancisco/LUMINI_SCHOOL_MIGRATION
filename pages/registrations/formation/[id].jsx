@@ -93,6 +93,24 @@ export default function Registrations({ formation: initialFormation }) {
         }
     }
 
+    useEffect(()=>{
+        if(user){        
+            axios.post(
+                `${process.env.NEXT_PUBLIC_API_BASE_URL}/registration/check`,
+                {
+                    formation: id,
+                    user: user._id
+                },
+                { withCredentials: true }
+            ).then((response)=>{
+                const { userIsRegisteredOnCurrentFormation } = response
+                userIsRegisteredOnCurrentFormation ? setUserIsRegisteredOnCurrentFormation(userIsRegisteredOnCurrentFormation) : setUserIsRegisteredOnCurrentFormation(false)
+            }).catch(()=>{
+                toast.error("Il y un disfonctionnement du côté serveur, on vous pris de revenir plus tard.")
+            })
+        }
+    }, [user])
+
     // const _handleSubmit = async (data) => {
     //     try{
     //         setRegistrationLoading(true)
