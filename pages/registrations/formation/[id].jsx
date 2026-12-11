@@ -207,9 +207,20 @@ export default function Registrations({ formation: initialFormation }) {
                                         <h2>Durée de la formation :</h2>
                                         <ul>
                                             <li>
-                                                <h3>Date et heure de début :</h3><strong>{FormatDateAndHourMG(f.beginDate)}</strong>
+                                                <span>
+                                                    <h4>Date et heure de début :</h4><strong>{FormatDateAndHourMG(f.beginDate)}</strong>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <span>
+                                                    <h4>Date et heure de fin :</h4><strong>{FormatDateAndHourMG(f.endDate)}</strong>
+                                                </span>
                                             </li>
                                         </ul>
+                                        <div className="note">
+                                            <span className="asterix">*</span>
+                                            <p>La formation durera ainsi <strong>5 jours successifs</strong>, de Lundi <strong>{FormatDateAndHourMG(f.beginDate)}</strong> jusqu'au Vendredi <strong>{FormatDateAndHourMG(f.endDate)}</strong>.</p>
+                                        </div>
                                     </li>
                                     <li className="details-element" id="coursePrice">
                                         <h2>Frais à payer :</h2>
