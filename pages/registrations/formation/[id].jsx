@@ -185,7 +185,7 @@ export default function Registrations({ formation: initialFormation }) {
                                     {
                                         userIsRegisteredOnCurrentFormation &&
                                         <div className="registered-badge-container">
-                                            <span>Vous êtes déjà inscrit(e) à cette formation</span>
+                                            <span>Vous êtes inscrit(e) à cette formation</span>
                                         </div>
                                     }
                                     <hr />
@@ -217,7 +217,7 @@ export default function Registrations({ formation: initialFormation }) {
                                         { registrationIsLoading && <Image src="/images/spinner.png" alt="chargement spinner" width={50} height={50} priority /> }
                                     </button>
                                 }
-                                { userIsRegisteredOnCurrentFormation && <a href="">Vous êtes déjà inscrit(e) à cette formation</a> }
+                                { userIsRegisteredOnCurrentFormation && <a href="">Vous êtes inscrit(e) à cette formation</a> }
                             </>
                         ) }
                     </section>
