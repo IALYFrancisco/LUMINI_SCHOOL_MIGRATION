@@ -152,10 +152,10 @@ export default function Registrations({ formation: initialFormation }) {
     const Register = async () => {
         try{
             if (!user) return setToggleInfosOverlay(true)
-            setRegistrationLoading(true)
+            setRegistrationIsLoading(true)
         }
         catch{}
-        finally{ setRegistrationLoading(false) }
+        // finally{ setRegistrationLoading(false) }
     }
 
     useEffect(()=>{
@@ -202,7 +202,7 @@ export default function Registrations({ formation: initialFormation }) {
                                     </div>
                                     { 
                                         !userIsRegisteredOnCurrentFormation &&
-                                        <button onClick={Register}>
+                                        <button onClick={Register} disabled={registrationIsLoading}>
                                             S'incrire à cette formation
                                             { registrationIsLoading && <Image src="/images/spinner.png" alt="chargement spinner" width={50} height={50} priority /> }
                                         </button>
@@ -232,7 +232,7 @@ export default function Registrations({ formation: initialFormation }) {
                                 </ul>
                                 { 
                                     !userIsRegisteredOnCurrentFormation &&
-                                    <button onClick={Register}>
+                                    <button onClick={Register} disabled={registrationIsLoading}>
                                         S'incrire à cette formation
                                         { registrationIsLoading && <Image src="/images/spinner.png" alt="chargement spinner" width={50} height={50} priority /> }
                                     </button>
