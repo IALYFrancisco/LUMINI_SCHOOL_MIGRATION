@@ -29,6 +29,18 @@
     animation: spinner infinite 3s linear;
 }
 
+#duration li {
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+}
+
+#duration strong {
+    color: var(--fourth);
+    text-align: end;
+    margin-bottom: -4px;
+}
+
 @media only screen and (max-width: 1024px) {
     .registrations-container {
         padding: 50px;
@@ -108,7 +120,6 @@
     display: flex;
     column-gap: 15px;
     align-items: center;
-    /* background-color: red; */
     margin-top: 30px;
 }
 

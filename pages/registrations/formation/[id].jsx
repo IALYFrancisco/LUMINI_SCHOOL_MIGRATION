@@ -9,6 +9,7 @@ import { useRouter } from "next/router"
 import Image from "next/image"
 import { toast } from "sonner"
 import Link from "next/link"
+import { FormatDateAndHourMG } from "@/contexts/DateRefactoring"
 
 // 🔹 Génération des routes statiques
 export async function getStaticPaths() {
@@ -204,6 +205,11 @@ export default function Registrations({ formation: initialFormation }) {
                                     </li>
                                     <li className="details-element" id="duration">
                                         <h2>Durée de la formation :</h2>
+                                        <ul>
+                                            <li>
+                                                <h3>Date et heure de début :</h3><strong>{FormatDateAndHourMG(f.beginDate)}</strong>
+                                            </li>
+                                        </ul>
                                     </li>
                                     <li className="details-element" id="coursePrice">
                                         <h2>Frais à payer :</h2>
