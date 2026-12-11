@@ -174,3 +174,11 @@
 .registered-badge-container a {
     text-decoration: underline;
 }
+
+#coursePrice p {
+    margin-top: 12px;
+}
+
+#coursePrice strong {
+    color: var(--fourth);
+}

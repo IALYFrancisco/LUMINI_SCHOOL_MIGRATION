@@ -228,6 +228,7 @@ export default function Registrations({ formation: initialFormation }) {
                                             <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
                                             {f.coursePrice} Ar
                                         </span>
+                                        <p>Le montant <strong>{f.coursePrice} Ar</strong> à payer afin d'assiter à cette formation recouvre les <strong>5 jours successifs</strong> dédiés aux cours.</p>
                                     </li>
                                     <li className="details-element" id="location">
                                         <h2>L'endroit où se déroule la formation :</h2>
