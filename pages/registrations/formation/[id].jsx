@@ -50,6 +50,7 @@ export default function Registrations({ formation: initialFormation }) {
 
     var [ toggleInfosOverlay, setToggleInfosOverlay ] = useState(false)
     var [ loginLoading, setLoginLoading ] = useState(false)
+    const [ userIsRegisteredOnCurrentFormation, setUserIsRegisteredOnCurrentFormation ] = useState(false) 
 
     const Login = async (data) => {
         try{
@@ -69,6 +70,8 @@ export default function Registrations({ formation: initialFormation }) {
             .then( async ()=>{
                 await axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/user/informations`, {withCredentials: true})
                     .then((response)=> {
+                        const { userIsRegisteredOnCurrentFormation } = response
+                        userIsRegisteredOnCurrentFormation ? setUserIsRegisteredOnCurrentFormation(userIsRegisteredOnCurrentFormation) : setUserIsRegisteredOnCurrentFormation(false)
                         setUser(response.data)
                         reset()
                         setToggleInfosOverlay(false)
