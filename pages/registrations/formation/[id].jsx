@@ -57,9 +57,13 @@ export default function Registrations({ formation: initialFormation }) {
             const user = {
                 email: data.email,
                 password: data.password
-            }    
-            await axios.post(`${process.env.NEXT_PUBLIC_API_BASE_URL}/authentication/login`,
+            }
+            const loginData = {
                 user,
+                formation: id
+            }
+            await axios.post(`${process.env.NEXT_PUBLIC_API_BASE_URL}/authentication/login`,
+                loginData,
                 { withCredentials: true }
             )
             .then( async ()=>{
