@@ -96,7 +96,6 @@ export default function Registrations({ formation: initialFormation }) {
 
     useEffect(()=>{
         if(user){
-            console.log(user)    
             axios.post(
                 `${process.env.NEXT_PUBLIC_API_BASE_URL}/registration/check`,
                 {
