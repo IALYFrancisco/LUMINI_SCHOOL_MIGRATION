@@ -224,6 +224,10 @@ export default function Registrations({ formation: initialFormation }) {
                                     </li>
                                     <li className="details-element" id="coursePrice">
                                         <h2>Frais à payer :</h2>
+                                        <span className="coursePrice" title="Frais de formation">
+                                            <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
+                                            {f.coursePrice} Ar
+                                        </span>
                                     </li>
                                     <li className="details-element" id="location">
                                         <h2>L'endroit où se déroule la formation :</h2>
