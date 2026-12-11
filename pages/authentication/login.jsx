@@ -28,7 +28,7 @@ export default function Login(){
             }
 
             await axios.post(`${process.env.NEXT_PUBLIC_API_BASE_URL}/authentication/login`,
-                user,
+                { user },
                 { withCredentials: true }
             )
             .then( async ()=>{
