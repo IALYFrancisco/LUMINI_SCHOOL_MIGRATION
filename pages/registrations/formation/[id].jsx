@@ -94,7 +94,8 @@ export default function Registrations({ formation: initialFormation }) {
     }
 
     useEffect(()=>{
-        if(user){        
+        if(user){
+            console.log(user)    
             axios.post(
                 `${process.env.NEXT_PUBLIC_API_BASE_URL}/registration/check`,
                 {
@@ -239,11 +240,11 @@ export default function Registrations({ formation: initialFormation }) {
                         <p>Vous devez vous connecter à votre compte <span className="form-span">LUMINI School</span> pour effectuer des actions d'inscription à une formation.</p>
                     </div>
                     <div className="element">
-                        <label for="email">Votre adresse email :</label>
+                        <label htmlFor="email">Votre adresse email :</label>
                         <input type="email" id="email" placeholder='Ex: johndoe@example.com' { ...register('email') } required/>
                     </div>
                     <div className="element">
-                        <label for="password">Votre mot de passe :</label>
+                        <label htmlFor="password">Votre mot de passe :</label>
                         <input type="password" id="password" placeholder='Saisissez votre mot de passe' { ...register('password') } required/>
                     </div>
                     <div className="infos-modal-actions">
