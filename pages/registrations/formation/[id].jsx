@@ -50,6 +50,7 @@ export default function Registrations({ formation: initialFormation }) {
 
     var [ toggleInfosOverlay, setToggleInfosOverlay ] = useState(false)
     var [ loginLoading, setLoginLoading ] = useState(false)
+    const [ registrationIsLoading, setRegistrationIsLoading ] = useState(false)
     const [ userIsRegisteredOnCurrentFormation, setUserIsRegisteredOnCurrentFormation ] = useState(false) 
 
     const Login = async (data) => {
@@ -110,7 +111,7 @@ export default function Registrations({ formation: initialFormation }) {
                 toast.error("Il y un disfonctionnement du côté serveur, on vous pris de revenir plus tard.")
             })
         }
-    }, [user])
+    }, [user, formation])
 
     // const _handleSubmit = async (data) => {
     //     try{
@@ -154,6 +155,7 @@ export default function Registrations({ formation: initialFormation }) {
             setRegistrationLoading(true)
         }
         catch{}
+        finally{ setRegistrationLoading(false) }
     }
 
     useEffect(()=>{
@@ -198,7 +200,13 @@ export default function Registrations({ formation: initialFormation }) {
                                             </span>
                                         </a>
                                     </div>
-                                    { !userIsRegisteredOnCurrentFormation && <button onClick={Register}>S'incrire à cette formation</button> }
+                                    { 
+                                        !userIsRegisteredOnCurrentFormation &&
+                                        <button onClick={Register}>
+                                            S'incrire à cette formation
+                                            { registrationIsLoading && <Image src="/images/spinner.png" alt="chargement spinner" width={50} height={50} priority /> }
+                                        </button>
+                                    }
                                     { userIsRegisteredOnCurrentFormation && <a href="">Vous êtes déjà inscrit(e) à cette formation</a> }
                                     <hr />
                                 </span>
@@ -222,7 +230,13 @@ export default function Registrations({ formation: initialFormation }) {
                                         <h2>L'endroit où se déroule la formation :</h2>
                                     </li>
                                 </ul>
-                                { !userIsRegisteredOnCurrentFormation && <button onClick={Register}>S'incrire à cette formation</button> }
+                                { 
+                                    !userIsRegisteredOnCurrentFormation &&
+                                    <button onClick={Register}>
+                                        S'incrire à cette formation
+                                        { registrationIsLoading && <Image src="/images/spinner.png" alt="chargement spinner" width={50} height={50} priority /> }
+                                    </button>
+                                }
                                 { userIsRegisteredOnCurrentFormation && <a href="">Vous êtes déjà inscrit(e) à cette formation</a> }
                             </>
                         ) }
