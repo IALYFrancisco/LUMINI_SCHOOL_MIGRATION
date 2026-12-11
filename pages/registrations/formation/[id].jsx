@@ -8,6 +8,7 @@ import Loading from "@/components/loading"
 import { useRouter } from "next/router"
 import Image from "next/image"
 import { toast } from "sonner"
+import Link from "next/link"
 
 // 🔹 Génération des routes statiques
 export async function getStaticPaths() {
@@ -186,6 +187,7 @@ export default function Registrations({ formation: initialFormation }) {
                                         userIsRegisteredOnCurrentFormation &&
                                         <div className="registered-badge-container">
                                             <span>Vous êtes inscrit(e) à cette formation</span>
+                                            <Link href="/dashboard/inscriptions">Voir mon inscription</Link>
                                         </div>
                                     }
                                     <hr />

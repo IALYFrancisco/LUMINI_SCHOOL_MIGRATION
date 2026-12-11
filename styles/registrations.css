@@ -104,15 +104,24 @@
     row-gap: 30px;
 }
 
+.registered-badge-container {
+    display: flex;
+    column-gap: 15px;
+    align-items: center;
+    /* background-color: red; */
+    margin-top: 30px;
+}
+
 .registered-badge-container span {
     width: max-content;
-    margin-top: 30px;
     color: green;
     background-color: rgb(211, 249, 211);
     padding: 8px 14px;
     border-radius: 60px;
-    display: flex;
-    align-items: center;
     column-gap: 8px;
     border: rgb(143, 235, 143) 1px solid;
+}
+
+.registered-badge-container a {
+    text-decoration: underline;
 }
