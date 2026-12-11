@@ -104,7 +104,7 @@ export default function Registrations({ formation: initialFormation }) {
                 },
                 { withCredentials: true }
             ).then((response)=>{
-                const { userIsRegisteredOnCurrentFormation } = response
+                const { userIsRegisteredOnCurrentFormation } = response.data
                 userIsRegisteredOnCurrentFormation ? setUserIsRegisteredOnCurrentFormation(userIsRegisteredOnCurrentFormation) : setUserIsRegisteredOnCurrentFormation(false)
             }).catch(()=>{
                 toast.error("Il y un disfonctionnement du côté serveur, on vous pris de revenir plus tard.")
