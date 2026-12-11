@@ -83,6 +83,17 @@
     font-weight: normal;
 }
 
+.registrations-container button:disabled {
+    background-color: grey;
+    transform: none;
+    column-gap: 10px;
+}
+
+.registrations-container button img {
+    width: 18px;
+    animation: spinner infinite 3s linear;
+}
+
 .registrations-container hr {
     margin: 40px 0;
 }
