@@ -103,3 +103,15 @@
     flex-direction: column;
     row-gap: 30px;
 }
+
+.registered-badge-container span {
+    width: max-content;
+    margin-top: 30px;
+    color: var(--thirdly);
+    background-color: var(--primary);
+    padding: 8px 14px;
+    border-radius: 60px;
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+}
