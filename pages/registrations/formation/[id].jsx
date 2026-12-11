@@ -123,7 +123,7 @@ export default function Registrations({ formation: initialFormation }) {
             ).then((response) => {
                 if(response.status === 201){
                   toast.success("Votre inscription a été créée avec succès ✅.")
-                  setUserIsRegisteredOnCurrentFormation(response.setUserIsRegisteredOnCurrentFormation)    
+                  setUserIsRegisteredOnCurrentFormation(response.data.userIsRegisteredOnCurrentFormation)    
                 }
             })
         }
