@@ -5,95 +5,75 @@
     color: var(--primary);
 }
 
-.registrations-container h2 {
-    margin-bottom: 30px;
-}
-
 .registrations-container .title {
     color: var(--fourth);
 }
 
-.registrations-container p {
-    font-size: 15px;
+.form-span {
+    color: var(--fourth);
+    font-weight: bold;
 }
 
-.registrations-container p a {
-    text-decoration: underline;
+#registration-form {
+    margin-top: 0;
 }
 
-.registrations-container .colored {
-    color: red;
-}
-
-.registrations-container form > div {
-    display: flex;
-    column-gap: 100px;
-    margin-top: 60px;
-}
-
-.registrations-container fieldset {
-    width: 50%;
-    border: none;
-}
-
-.registrations-container input {
-    width: 100%;
-    height: 40px;
-    outline: none;
-    border-radius: 5px;
-    border: 2px solid #1b223261;
-    padding: 10px;
-    font-weight: 900;
-    transition: .25s;
-    margin-top: 10px;
-}
-
-.registrations-container input:focus {
-    transition: .25s;
-    border-color: #1b2232;
-}
-
-.registrations-container .element {
-    margin-top: 30px;
-}
-
-.registrations-container form label {
-    font-weight: 900;
-}
-
-.registrations-container textarea {
-    width: 100%;
-    outline: none;
-    border-radius: 5px;
-    border: 2px solid #1b223261;
-    padding: 10px;
-    font-weight: 900;
-    transition: .25s;
-    margin-top: 10px;
-    resize: none;
-    height: 225px;
-}
-
-.registrations-container form button {
-    background-color: var(--primary);
-    color: var(--secondary);
-    outline: none;
-}
-
-.registrations-container form button:disabled {
+#registration-form button:disabled {
     background-color: grey;
     transform: none;
     column-gap: 10px;
 }
 
-.registrations-container form button img {
-    width: 30px;
+#registration-form button img {
+    width: 18px;
+    animation: spinner infinite 3s linear;
 }
 
-.registrations-container button .loader {
-    animation: spinner infinite 3s linear;
-    width: 25px;
-    height: 25px;
+#duration h2,
+#coursePrice h2 {
+    margin-bottom: 10px;
+}
+
+#duration ul {
+    display: flex;
+    flex-direction: column;
+    row-gap: 12px;
+}
+
+#duration li {
+    list-style-type: circle;
+    display: list-item;
+    margin-left: 18px;
+}
+
+#duration .note {
+    margin-top: 12px;
+    display: flex;
+}
+
+#duration .asterix {
+    color: red;
+    font-size: 25px;
+    font-weight: bolder;
+    display: inline;
+    align-items: center;
+    margin-right: 10px;
+}
+
+#duration p {
+    display: inline;
+}
+
+#duration span {
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+}
+
+#duration strong {
+    color: var(--fourth);
+    text-align: end;
+    margin-bottom: -4px;
 }
 
 @media only screen and (max-width: 1024px) {
@@ -128,7 +108,8 @@
     column-gap: 8px;
 }
 
-.registrations-container .badges span {
+.registrations-container .badges span,
+#coursePrice span {
     color: var(--thirdly);
     background-color: var(--primary);
     padding: 8px 14px;
@@ -136,9 +117,68 @@
     display: flex;
     align-items: center;
     column-gap: 8px;
+    width: max-content;
 }
 
-.registrations-container .badges span img {
+.registrations-container .badges span img,
+#coursePrice span img {
     width: 20px;
     height: auto;
+}
+
+.registrations-container button {
+    background-color: var(--fourth);
+    color: var(--thirdly);
+    margin-top: 30px;
+    font-weight: normal;
+}
+
+.registrations-container button:disabled {
+    background-color: grey;
+    transform: none;
+    column-gap: 10px;
+}
+
+.registrations-container button img {
+    width: 18px;
+    animation: spinner infinite 3s linear;
+}
+
+.registrations-container hr {
+    margin: 40px 0;
+}
+
+.formation-details {
+    display: flex;
+    flex-direction: column;
+    row-gap: 60px;
+}
+
+.registered-badge-container {
+    display: flex;
+    column-gap: 15px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.registered-badge-container span {
+    width: max-content;
+    color: green;
+    background-color: rgb(211, 249, 211);
+    padding: 8px 14px;
+    border-radius: 60px;
+    column-gap: 8px;
+    border: rgb(143, 235, 143) 1px solid;
+}
+
+.registered-badge-container a {
+    text-decoration: underline;
+}
+
+#coursePrice p {
+    margin-top: 12px;
+}
+
+#coursePrice strong {
+    color: var(--fourth);
 }
