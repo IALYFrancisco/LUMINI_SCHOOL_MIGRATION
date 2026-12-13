@@ -49,15 +49,14 @@ header .actions a:nth-child(1) button img {
 }
 
 header .actions a:nth-child(2) button {
-    background-color: transparent;
-    color: var(--fourth);
-    border: 1px solid var(--fourth);
+    background-color: var(--secondary);
+    color: var(--primary);
+    border: 1px solid var(--secondary);
 }
 
 header .actions a:nth-child(2) button:hover {
-    background-color: var(--secondary);
+    background-color: var(--thirdly);
     color: var(--primary);
-    border: 1px solid var(--primary);
 }
 
 button {
