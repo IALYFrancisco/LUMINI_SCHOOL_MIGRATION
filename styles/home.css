@@ -35,6 +35,13 @@ header .actions {
     column-gap: 30px;
 }
 
+header .actions a:nth-child(1) button {
+    background-color: var(--fourth);
+    color: var(--secondary);
+    border: 1px solid var(--fourth);
+    padding: 14px 15px;
+}
+
 header .actions a:nth-child(2) button {
     background-color: transparent;
     color: var(--fourth);
