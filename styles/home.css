@@ -37,16 +37,21 @@ header .actions {
 
 header .actions a:nth-child(1) button {
     background-color: var(--fourth);
-    color: var(--secondary);
+    color: var(--thirdly);
     border: 1px solid var(--fourth);
-    padding: 14px 15px;
+    font-weight: normal;
+    padding: 10px 15px;
+}
+
+header .actions a:nth-child(1) button img {
+    width: 15px;
+    height: auto;
 }
 
 header .actions a:nth-child(2) button {
     background-color: transparent;
     color: var(--fourth);
     border: 1px solid var(--fourth);
-    padding: 14px 15px;
 }
 
 header .actions a:nth-child(2) button:hover {
