@@ -44,7 +44,7 @@ export function Nav(){
                                 </li>
                                 <li>
                                     <Link href="/authentication/register">
-                                        <button>Créer un compte</button>
+                                        <button className="signup">Créer un compte</button>
                                     </Link>
                                 </li> 
                             </ul>

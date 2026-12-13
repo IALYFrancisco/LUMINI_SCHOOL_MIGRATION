@@ -130,6 +130,11 @@ nav {
     margin: auto;
 }
 
+nav .signup {
+    background-color: var(--fourth);
+    color: var(--thirdly);
+}
+
 .nav-container {
     background-color: var(--primary);
 }
@@ -142,7 +147,7 @@ nav ul {
 }
 
 nav ul ul {
-    column-gap: 40px;
+    column-gap: 30px;
 }
 
 nav ul li {
