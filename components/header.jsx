@@ -10,7 +10,7 @@ export function Header(){
             <header>
                 <div>
                     <div className="left">
-                        <h1>L'informatique vous intéresse ? Voulez-vous y former ?</h1>
+                        <h1>Développez vos compétences en informatique et maîtrisez les technologies du web.</h1>
                         <p>Vous êtes donc au bon endroit 👍. Plusieurs modules de nos formations sont faites pour vous.</p>
                         <div className="actions">
                             <a href="#demo-formations">
