@@ -13,11 +13,11 @@ export function Header(){
                         <h1>Développez vos compétences en informatique et maîtrisez les technologies du web.</h1>
                         <p>Apprenez la programmation 💻, le développement web et les outils numériques grâce aux formations proposées par LUMINI School.</p>
                         <div className="actions">
-                            <a href="#demo-formations">
-                                <button>En savoir plus <Image width={32} height={32} priority src='/images/arrow.png' alt="flèche pointant  à droite"/></button>
+                            <a href="/formations">
+                                <button>Découvrir nos formations  <Image width={32} height={32} priority src='/images/arrow.png' alt="flèche pointant  à droite"/></button>
                             </a>
-                            <Link href="/formations">
-                                <button>Voir toutes les formations</button>
+                            <Link href="">
+                                <button>Contacter LUMINI School</button>
                             </Link>
                         </div>
                     </div>
