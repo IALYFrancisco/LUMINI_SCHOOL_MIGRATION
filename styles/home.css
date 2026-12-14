@@ -128,6 +128,36 @@ header .right img.clavier {
     transform: rotateZ(20deg);
 }
 
+header .right p {
+    position: absolute;
+    font-style: normal !important;
+    display: flex;
+    align-items: center;
+    column-gap: 6px;
+    color: var(--secondary);
+    background-color: #fffbfc3c;
+    width: max-content;
+    padding: 5px 12px;
+    border-radius: 50px;
+}
+
+header .right p div {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--secondary);
+    color: var(--secondary);
+}
+
+header .right p:first-child {
+    left: -100px;
+    top: 100px;
+}
+
+header .right p:nth-child(2) {
+    bottom: 50px;
+}
+
 nav {
     padding: 0 100px;
     max-width: 1440px;
