@@ -100,7 +100,6 @@ header .right {
     display: flex;
     justify-content: end;
     width: 50%;
-    overflow: hidden;
 }
 
 header .right img.femme {
