@@ -24,9 +24,9 @@ export function Header(){
                     </div>
                     <div className="right">
                         <div className="img-container">
-                            <p><div></div>Développement web</p>
-                            <p><div></div>Programmation</p>
-                            <p><div></div>Fromations en informatique</p>
+                            <p><span></span>Développement web</p>
+                            <p><span></span>Programmation</p>
+                            <p><span></span>Fromations en informatique</p>
                             <Image src="/images/laptop3.png" className="femme" width={429} height={581} priority alt="jeune femme tenant un laptop"/>
                         </div>
                     </div>

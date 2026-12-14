@@ -177,12 +177,11 @@ header .right p {
     border-radius: 50px;
 }
 
-header .right p div {
+header .right p span {
     width: 10px;
     height: 10px;
     border-radius: 50%;
     background-color: var(--secondary);
-    color: var(--secondary);
 }
 
 header .right p:first-child {
