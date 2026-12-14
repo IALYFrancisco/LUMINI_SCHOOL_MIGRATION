@@ -155,7 +155,13 @@ header .right p:first-child {
 }
 
 header .right p:nth-child(2) {
+    top: 225px;
+    right: 50px;    
+}
+
+header .right p:nth-child(3) {
     bottom: 50px;
+    left: -50px;
 }
 
 nav {
