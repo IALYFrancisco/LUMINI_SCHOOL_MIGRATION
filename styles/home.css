@@ -9,9 +9,18 @@ header > div {
     width: 100%;
     max-width: 1440px;
     margin: auto;
-    padding: 100px 100px 50px 100px;
+    padding: 60px 100px 50px 100px;
     display: flex;
     justify-content: space-between;
+}
+
+header > div p:nth-child(1){
+    color: var(--secondary);
+    font-style: oblique;
+    background-color: #fffbfc3c;
+    width: max-content;
+    padding: 5px 12px;
+    border-radius: 50px;
 }
 
 header .left {
@@ -26,7 +35,7 @@ header h1 {
 
 header p {
     color: var(--secondary);
-    margin-bottom: 40px;
+    margin-bottom: 50px;
     width: 80%;
 }
 

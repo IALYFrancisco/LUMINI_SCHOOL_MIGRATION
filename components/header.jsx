@@ -10,6 +10,7 @@ export function Header(){
             <header>
                 <div>
                     <div className="left">
+                        <p>Un petit badge pour le SEO</p>
                         <h1>Développez vos compétences en informatique et maîtrisez les technologies du web.</h1>
                         <p>Apprenez la programmation 💻, le développement web et les outils numériques grâce aux formations proposées par LUMINI School.</p>
                         <div className="actions">
