@@ -16,6 +16,7 @@
 
 #registration-form {
     margin-top: 0;
+    width: calc(100% - 50px);
 }
 
 #registration-form button:disabled {
