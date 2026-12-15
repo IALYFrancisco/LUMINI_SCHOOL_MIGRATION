@@ -232,6 +232,7 @@ export default function Registrations({ formation: initialFormation }) {
                                     </li>
                                     <li className="details-element" id="location">
                                         <h2>L'endroit où se déroule la formation :</h2>
+                                        <p>Toute les séances de cette formation se déroule à <strong>{f.coursePlace}</strong>.</p>
                                     </li>
                                 </ul>
                                 { 
