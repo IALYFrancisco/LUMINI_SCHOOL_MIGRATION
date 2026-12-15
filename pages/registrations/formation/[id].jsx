@@ -233,6 +233,16 @@ export default function Registrations({ formation: initialFormation }) {
                                     <li className="details-element" id="location">
                                         <h2>L'endroit où se déroule la formation :</h2>
                                         <p>Toute les séances de cette formation se déroule à <strong>{f.coursePlace}</strong>.</p>
+                                        <ul>
+                                            <li>
+                                                <h4>Descriptions :</h4>
+                                                <p>En face de Gamo se trouve un batîment de couleur entièrement blanche, la salle de formation se trouve dans son enceinte.</p>
+                                                <a href="" target="_blank">Voir sur google map</a>
+                                            </li>
+                                            <li>
+                                                <h4>Images pour plus de détails :</h4>
+                                            </li>
+                                        </ul>
                                     </li>
                                 </ul>
                                 { 

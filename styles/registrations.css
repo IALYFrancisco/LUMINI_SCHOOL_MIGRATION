@@ -67,6 +67,7 @@
 
 #duration span {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     column-gap: 8px;
 }
@@ -154,6 +155,7 @@
     display: flex;
     flex-direction: column;
     row-gap: 60px;
+    margin-bottom: 60px;
 }
 
 .registered-badge-container {
@@ -187,4 +189,24 @@
 
 #location strong {
     color: var(--fourth);
+}
+
+#location ul {
+    margin-top: 30px;
+}
+
+#location ul h4 {
+    margin-bottom: 12px;
+}
+
+#location ul li p {
+    margin: 12px 0;
+}
+
+#location ul li:nth-child(1) {
+    margin-bottom: 30px;
+}
+
+#location a {
+    text-decoration: underline;
 }
