@@ -30,7 +30,8 @@
 }
 
 #duration h2,
-#coursePrice h2 {
+#coursePrice h2,
+#location h2 {
     margin-bottom: 10px;
 }
 
@@ -181,5 +182,9 @@
 }
 
 #coursePrice strong {
+    color: var(--fourth);
+}
+
+#location strong {
     color: var(--fourth);
 }
