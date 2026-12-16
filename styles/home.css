@@ -14,9 +14,8 @@ header > div {
     justify-content: space-between;
 }
 
-header > div p:nth-child(1){
+header > div .left p:nth-child(1){
     color: var(--secondary);
-    font-style: oblique;
     background-color: #fffbfc3c;
     width: max-content;
     padding: 5px 12px;
