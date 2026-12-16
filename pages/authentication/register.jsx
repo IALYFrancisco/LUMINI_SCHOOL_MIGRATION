@@ -49,6 +49,7 @@ export default function Register(){
             <>
                 <Head>
                     <title>Création de compte | LUMINI School - Plateforme de formation en informatique</title>
+                    <meta name="robots" content="noindex, nofollow" key="robots" />
                     <link rel="canonical" href="https://luminischool.onrender.com/authentication/register" />
                     <meta name="description" content="Créez votre compte LUMINI School et bénéficiez d'un espace personnel complet pour gérer vos inscriptions, paiements et toutes vos activités sur la plateforme en toute simplicité."/>
                     

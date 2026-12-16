@@ -1,6 +1,6 @@
 header {
     width: 100%;
-    height: 500px;
+    height: 550px;
     background-color: var(--primary);
     overflow: hidden;
 }
@@ -9,9 +9,17 @@ header > div {
     width: 100%;
     max-width: 1440px;
     margin: auto;
-    padding: 100px 100px 50px 100px;
+    padding: 60px 100px 50px 100px;
     display: flex;
     justify-content: space-between;
+}
+
+header > div .left p:nth-child(1){
+    color: var(--secondary);
+    background-color: #fffbfc3c;
+    width: max-content;
+    padding: 5px 12px;
+    border-radius: 50px;
 }
 
 header .left {
@@ -20,13 +28,13 @@ header .left {
 
 header h1 {
     color: var(--secondary);
-    margin-bottom: 40px;
+    margin-bottom: 30px;
     line-height: 50px;
 }
 
 header p {
     color: var(--secondary);
-    margin-bottom: 40px;
+    margin-bottom: 50px;
     width: 80%;
 }
 
@@ -35,17 +43,28 @@ header .actions {
     column-gap: 30px;
 }
 
-header .actions a:nth-child(2) button {
-    background-color: transparent;
-    color: var(--fourth);
+header .actions a:nth-child(1) button {
+    background-color: var(--fourth);
+    color: var(--thirdly);
     border: 1px solid var(--fourth);
-    padding: 14px 15px;
+    font-weight: normal;
+    padding: 10px 15px;
+}
+
+header .actions a:nth-child(1) button img {
+    width: 15px;
+    height: auto;
+}
+
+header .actions a:nth-child(2) button {
+    background-color: var(--secondary);
+    color: var(--primary);
+    border: 1px solid var(--secondary);
 }
 
 header .actions a:nth-child(2) button:hover {
-    background-color: var(--secondary);
+    background-color: var(--thirdly);
     color: var(--primary);
-    border: 1px solid var(--primary);
 }
 
 button {
@@ -76,15 +95,51 @@ button:hover {
     column-gap: 25px;
 }
 
+@keyframes floating1 {
+    0%{
+        top: 100px;
+    }
+    50%{
+        top: 95px;
+        transform: rotate(5deg);
+    }
+    100%{
+        top: 100px;
+    }
+}
+
+@keyframes floating2 {
+    0%{
+        right: 50px;
+    }
+    50%{
+        right: 40px;
+    }
+    100%{
+        right: 50px;
+    }
+}
+
+@keyframes floating3 {
+    0%{
+        bottom: 50px;
+    }
+    50%{
+        bottom: 40px;
+    }
+    100%{
+        bottom: 50px;
+    }
+}
+
 header .right {
     display: flex;
     justify-content: end;
     width: 50%;
-    overflow: hidden;
 }
 
 header .right img.femme {
-    margin-top: -100px;
+    margin-top: -55px;
     max-width: 400px;
     height: auto;
 }
@@ -108,6 +163,44 @@ header .right img.clavier {
     transform: rotateZ(20deg);
 }
 
+header .right p {
+    position: absolute;
+    font-style: normal !important;
+    display: flex;
+    align-items: center;
+    column-gap: 6px;
+    color: var(--secondary);
+    background-color: #fffbfc3c;
+    width: max-content;
+    padding: 5px 12px;
+    border-radius: 50px;
+}
+
+header .right p span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--secondary);
+}
+
+header .right p:first-child {
+    left: -100px;
+    top: 100px;
+    animation: floating1 3s infinite ease-in-out;
+}
+
+header .right p:nth-child(2) {
+    top: 225px;
+    right: 50px;    
+    animation: floating2 3s infinite ease-in-out;
+}
+
+header .right p:nth-child(3) {
+    bottom: 50px;
+    left: -50px;
+    animation: floating3 3s infinite ease-in-out;
+}
+
 nav {
     padding: 0 100px;
     max-width: 1440px;
@@ -117,6 +210,11 @@ nav {
     background-color: var(--primary);
     color: var(--secondary);
     margin: auto;
+}
+
+nav .signup {
+    background-color: var(--fourth);
+    color: var(--thirdly);
 }
 
 .nav-container {
@@ -131,7 +229,7 @@ nav ul {
 }
 
 nav ul ul {
-    column-gap: 40px;
+    column-gap: 30px;
 }
 
 nav ul li {
@@ -147,7 +245,7 @@ nav ul .menu {
 }
 
 nav ul .menu img {
-    width: 50px;
+    width: 30px;
     height: auto;
 }
 
@@ -218,8 +316,8 @@ nav ul .menu img {
 
 header .img-container {
     border: 3px var(--secondary) dashed;
-    border-top-left-radius: 50%;
-    border-top-right-radius: 50%;
+    border-top-left-radius: 1000px;
+    border-top-right-radius: 1000px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1047,6 +1145,15 @@ footer .actions button {
     color: var(--secondary);
 }
 
+@media only screen and (max-width: 1160px) {
+    header {
+        height: 600px;
+    }
+    header .right img.femme {
+        margin-top: 0px;
+    }
+}
+
 @media only screen and (max-width: 1024px) {
 
     header > div {
@@ -1078,7 +1185,7 @@ footer .actions button {
     }
 
     header {
-        height: 850px;
+        height: 1050px;
     }
 
     nav {
@@ -1136,6 +1243,10 @@ footer .actions button {
 
     .info-page {
         padding: 0 50px;
+    }
+
+    header .right p:first-child {
+        left: -50px;
     }
 
 }
@@ -1220,6 +1331,29 @@ footer .actions button {
         margin-top: -50px;
     }
 
+    header .right p:first-child {
+        left: 0px;
+    }
+
+    header .right p:nth-child(3) {
+        left: 50px;
+    }
+
+    header .right p:nth-child(2) {
+        top: 20px;
+    }
+
+}
+
+@media only screen and (max-width: 520px) {
+    header {
+        height: 1125px;
+    }
+
+    header .left .actions {
+        flex-wrap: wrap;
+        row-gap: 30px;
+    }
 }
 
 .mobile-menu {

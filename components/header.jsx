@@ -10,19 +10,23 @@ export function Header(){
             <header>
                 <div>
                     <div className="left">
-                        <h1>L'informatique vous intéresse ? Voulez-vous y former ?</h1>
-                        <p>Vous êtes donc au bon endroit 👍. Plusieurs modules de nos formations sont faites pour vous.</p>
+                        <p>Apprendre · Pratiquer · Progresser</p>
+                        <h1>Développez vos compétences en informatique et maîtrisez les technologies du web.</h1>
+                        <p>Apprenez la programmation 💻, le développement web et les outils numériques grâce aux formations proposées par LUMINI School.</p>
                         <div className="actions">
-                            <a href="#demo-formations">
-                                <button>En savoir plus <Image width={32} height={32} priority src='/images/arrow.png' alt="flèche pointant  à droite"/></button>
-                            </a>
                             <Link href="/formations">
-                                <button>Voir toutes les formations</button>
+                                <button>Découvrir nos formations  <Image width={24} height={24} priority src='/images/right-arrow.png' alt="flèche pointant  à droite"/></button>
+                            </Link>
+                            <Link href="#contact">
+                                <button>Contacter LUMINI School</button>
                             </Link>
                         </div>
                     </div>
                     <div className="right">
                         <div className="img-container">
+                            <p><span></span>Développement web</p>
+                            <p><span></span>Programmation</p>
+                            <p><span></span>Formation informatique</p>
                             <Image src="/images/laptop3.png" className="femme" width={429} height={581} priority alt="jeune femme tenant un laptop"/>
                         </div>
                     </div>
