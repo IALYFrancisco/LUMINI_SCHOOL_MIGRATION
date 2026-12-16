@@ -1246,6 +1246,10 @@ footer .actions button {
         padding: 0 50px;
     }
 
+    header .right p:first-child {
+        left: -50px;
+    }
+
 }
 
 @media only screen and (max-width: 768px) {
@@ -1326,6 +1330,18 @@ footer .actions button {
     header .right img.femme {
         width: 100%;
         margin-top: -50px;
+    }
+
+    header .right p:first-child {
+        left: 0px;
+    }
+
+    header .right p:nth-child(3) {
+        left: 50px;
+    }
+
+    header .right p:nth-child(2) {
+        top: 20px;
     }
 
 }
