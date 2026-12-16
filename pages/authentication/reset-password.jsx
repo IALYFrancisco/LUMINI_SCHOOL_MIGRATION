@@ -12,6 +12,7 @@ export default function ResetPassword(){
         <IsNotAuthenticated>
             <Head>
                 <title>Réinitialisation de mot de passe | LUMINI School - Plateforme de formation en informatique</title>
+                <meta name="robots" content="noindex, nofollow" key="robots" />
             </Head>
             <Nav/>
             <section className="reset-password-form">

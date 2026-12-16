@@ -13,6 +13,7 @@ export default function ForgottenPassword(){
         <IsNotAuthenticated>
             <Head>
                 <title>Mot de passe oublié | LUMINI School - Plateforme de formation en informatique</title>
+                <meta name="robots" content="noindex, nofollow" key="robots" />
             </Head>
             <Nav/>
             <section className="forgotten-password-form">

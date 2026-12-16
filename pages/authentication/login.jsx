@@ -58,6 +58,7 @@ export default function Login(){
             <>
                 <Head>
                     <title>Connexion | LUMINI School - Plateforme de formation en informatique</title>
+                    <meta name="robots" content="noindex, nofollow" key="robots" />
                     <link rel="canonical" href="https://luminischool.onrender.com/authentication/login" />
                     <meta name="description" content="Accédez à votre espace personnel LUMINI School pour consulter les détails de votre inscription et effectuer le paiement de vos frais de formation en présentiel."/>
 
