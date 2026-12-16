@@ -1146,6 +1146,15 @@ footer .actions button {
     color: var(--secondary);
 }
 
+@media only screen and (max-width: 1160px) {
+    header {
+        height: 600px;
+    }
+    header .right img.femme {
+        margin-top: 0px;
+    }
+}
+
 @media only screen and (max-width: 1024px) {
 
     header > div {
@@ -1177,7 +1186,7 @@ footer .actions button {
     }
 
     header {
-        height: 850px;
+        height: 1050px;
     }
 
     nav {
