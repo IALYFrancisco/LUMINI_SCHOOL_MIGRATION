@@ -211,6 +211,7 @@ export default function Registrations({ formation: initialFormation }) {
                                             <li>Le bios et les touches permettant de les ouvrir.</li>
                                             <li>Les configurations avant l'installation du système.</li>
                                         </ul>
+                                        <p><span className="asterix">*</span>Ces modules sont les grands points à traiter lors du formation à part les bonnes pratiques et les tips pour bien réussir.</p>
                                     </li>
                                     <li className="details-element" id="duration">
                                         <h2>Durée de la formation :</h2>
