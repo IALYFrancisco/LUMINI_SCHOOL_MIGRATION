@@ -197,8 +197,12 @@ export default function Registrations({ formation: initialFormation }) {
                                     <li className="details-element">
                                         <h2>Titre de la formation : <span className="title">"{f.title}"</span></h2>
                                     </li>
-                                    <li className="details-element">
+                                    <li className="details-element" id="prerequists">
                                         <h2>Prérequis :</h2>
+                                        <p>Les prérequis suivant sont bon à savoir pour mieux assister à cette formation. <br /> Ils permettents aux apprenants de bien comprendre le cours lors du formation et aussi avoir une longueur d'avance.</p>
+                                        <ul>
+                                            <li></li>
+                                        </ul>
                                     </li>
                                     <li className="details-element">
                                         <h2>Les modules à traiter :</h2>
