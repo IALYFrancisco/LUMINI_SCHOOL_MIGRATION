@@ -33,7 +33,8 @@
 #duration h2,
 #coursePrice h2,
 #location h2,
-#prerequists h2 {
+#prerequists h2,
+#modals h2 {
     margin-bottom: 10px;
 }
 
