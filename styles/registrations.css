@@ -32,7 +32,9 @@
 
 #duration h2,
 #coursePrice h2,
-#location h2 {
+#location h2,
+#prerequists h2,
+#modals h2 {
     margin-bottom: 10px;
 }
 
@@ -53,9 +55,10 @@
     display: flex;
 }
 
-#duration .asterix {
+#duration .asterix,
+#modals .asterix {
     color: red;
-    font-size: 25px;
+    font-size: 20px;
     font-weight: bolder;
     display: inline;
     align-items: center;
@@ -210,4 +213,15 @@
 
 #location a {
     text-decoration: underline;
+}
+
+#modals p {
+    margin-top: 20px;
+    display: flex;
+}
+
+#modals ul {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
 }

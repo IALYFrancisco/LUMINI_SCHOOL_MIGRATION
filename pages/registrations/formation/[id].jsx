@@ -197,11 +197,21 @@ export default function Registrations({ formation: initialFormation }) {
                                     <li className="details-element">
                                         <h2>Titre de la formation : <span className="title">"{f.title}"</span></h2>
                                     </li>
-                                    <li className="details-element">
+                                    <li className="details-element" id="prerequists">
                                         <h2>Prérequis :</h2>
+                                        <p>Les prérequis suivant sont bon à savoir pour mieux assister à cette formation. <br /> Ils permettents aux apprenants de bien comprendre le cours lors du formation et aussi avoir une longueur d'avance.</p>
+                                        <ul>
+                                            <li></li>
+                                        </ul>
                                     </li>
-                                    <li className="details-element">
+                                    <li className="details-element" id="modals">
                                         <h2>Les modules à traiter :</h2>
+                                        <ul>
+                                            <li>Où télécharger le système à installer.</li>
+                                            <li>Le bios et les touches permettant de les ouvrir.</li>
+                                            <li>Les configurations avant l'installation du système.</li>
+                                        </ul>
+                                        <p><span className="asterix">*</span>Ces modules sont les grands points à traiter lors du formation à part les bonnes pratiques et les tips pour bien réussir.</p>
                                     </li>
                                     <li className="details-element" id="duration">
                                         <h2>Durée de la formation :</h2>

@@ -707,6 +707,11 @@ footer .actions button {
     position: relative;
 }
 
+.formations-container a {
+    display: block;
+    width: max-content;
+}
+
 .formations-container .head {
     width: 50%;
 }
