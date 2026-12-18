@@ -207,9 +207,18 @@ export default function Registrations({ formation: initialFormation }) {
                                     <li className="details-element" id="modals">
                                         <h2>Les modules à traiter :</h2>
                                         <ul>
-                                            <li>Où télécharger le système à installer.</li>
-                                            <li>Le bios et les touches permettant de les ouvrir.</li>
-                                            <li>Les configurations avant l'installation du système.</li>
+                                            <li>
+                                                <Image src="/images/check.png" alt="module de formation" width={24} height={24} priority />
+                                                Image Où télécharger le système à installer.
+                                            </li>
+                                            <li>
+                                                <Image src="/images/check.png" alt="module de formation" width={24} height={24} priority />
+                                                Le bios et les touches permettant de les ouvrir.
+                                            </li>
+                                            <li>
+                                                <Image src="/images/check.png" alt="module de formation" width={24} height={24} priority />
+                                                Les configurations avant l'installation du système.
+                                            </li>
                                         </ul>
                                         <p><span className="asterix">*</span>Ces modules sont les grands points à traiter lors du formation à part les bonnes pratiques et les tips pour bien réussir.</p>
                                     </li>
