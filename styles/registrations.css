@@ -236,3 +236,44 @@
     width: 20px;
     height: auto;
 }
+
+#prerequists ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+#prerequists ul li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-left: 25px;
+}
+
+/* Ligne reliant chaque point au suivant */
+#prerequists ul li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 50%;
+  bottom: calc(-50% - 5px);
+  width: 2px;
+  background: var(--fourth);
+}
+
+/* Points */
+#prerequists ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--fourth);
+  z-index: 1;
+}

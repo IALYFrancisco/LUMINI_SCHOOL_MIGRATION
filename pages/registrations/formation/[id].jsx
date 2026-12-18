@@ -201,7 +201,9 @@ export default function Registrations({ formation: initialFormation }) {
                                         <h2>Prérequis :</h2>
                                         <p>Les prérequis suivant sont bon à savoir pour mieux assister à cette formation. <br /> Ils permettents aux apprenants de bien comprendre le cours lors du formation et aussi avoir une longueur d'avance.</p>
                                         <ul>
-                                            <li></li>
+                                            <li>Avoir une notion en développement web.</li>
+                                            <li>Avoir la logique des langages de balisage.</li>
+                                            <li>Connaître les bases de HTML.</li>
                                         </ul>
                                     </li>
                                     <li className="details-element" id="modals">
