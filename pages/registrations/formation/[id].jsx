@@ -10,6 +10,7 @@ import Image from "next/image"
 import { toast } from "sonner"
 import Link from "next/link"
 import { FormatDateAndHourMG } from "@/contexts/DateRefactoring"
+import { FormatCoursePrice } from "@/contexts/PriceRefactoring"
 
 // 🔹 Génération des routes statiques
 export async function getStaticPaths() {
@@ -173,7 +174,7 @@ export default function Registrations({ formation: initialFormation }) {
                                         <a href="#coursePrice">
                                             <span className="coursePrice" title="Frais de formation">
                                                 <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
-                                                {f.coursePrice} Ar
+                                                {FormatCoursePrice(f.coursePrice)} Ar
                                             </span>
                                         </a>
                                     </div>
