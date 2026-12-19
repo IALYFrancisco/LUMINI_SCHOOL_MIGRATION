@@ -10,6 +10,7 @@ import Image from "next/image"
 import { toast } from "sonner"
 import Link from "next/link"
 import { FormatDateAndHourMG } from "@/contexts/DateRefactoring"
+import { FormatCoursePrice } from "@/contexts/PriceRefactoring"
 
 // 🔹 Génération des routes statiques
 export async function getStaticPaths() {
@@ -173,7 +174,7 @@ export default function Registrations({ formation: initialFormation }) {
                                         <a href="#coursePrice">
                                             <span className="coursePrice" title="Frais de formation">
                                                 <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
-                                                {f.coursePrice} Ar
+                                                {FormatCoursePrice(f.coursePrice)} Ar
                                             </span>
                                         </a>
                                     </div>
@@ -201,15 +202,26 @@ export default function Registrations({ formation: initialFormation }) {
                                         <h2>Prérequis :</h2>
                                         <p>Les prérequis suivant sont bon à savoir pour mieux assister à cette formation. <br /> Ils permettents aux apprenants de bien comprendre le cours lors du formation et aussi avoir une longueur d'avance.</p>
                                         <ul>
-                                            <li></li>
+                                            <li>Avoir une notion en développement web.</li>
+                                            <li>Avoir la logique des langages de balisage.</li>
+                                            <li>Connaître les bases de HTML.</li>
                                         </ul>
                                     </li>
                                     <li className="details-element" id="modals">
                                         <h2>Les modules à traiter :</h2>
                                         <ul>
-                                            <li>Où télécharger le système à installer.</li>
-                                            <li>Le bios et les touches permettant de les ouvrir.</li>
-                                            <li>Les configurations avant l'installation du système.</li>
+                                            <li>
+                                                <Image src="/images/check.png" alt="module de formation" width={24} height={24} priority />
+                                                Image Où télécharger le système à installer.
+                                            </li>
+                                            <li>
+                                                <Image src="/images/check.png" alt="module de formation" width={24} height={24} priority />
+                                                Le bios et les touches permettant de les ouvrir.
+                                            </li>
+                                            <li>
+                                                <Image src="/images/check.png" alt="module de formation" width={24} height={24} priority />
+                                                Les configurations avant l'installation du système.
+                                            </li>
                                         </ul>
                                         <p><span className="asterix">*</span>Ces modules sont les grands points à traiter lors du formation à part les bonnes pratiques et les tips pour bien réussir.</p>
                                     </li>
