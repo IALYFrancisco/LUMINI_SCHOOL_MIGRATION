@@ -1,3 +1,3 @@
 export function FormatCoursePrice(price){
-    return new Intl.NumberFormat("fr-FR").format(price)
+  return price.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 }
