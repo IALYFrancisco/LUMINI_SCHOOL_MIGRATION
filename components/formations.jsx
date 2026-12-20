@@ -5,6 +5,7 @@ import { FormationsSlider } from "./formations-slider";
 import axios from "axios";
 import Link from "next/link";
 import "swiper/css";
+import Image from "next/image";
 
 export function Formations() {
     const [formations, setFormations] = useState([]);
@@ -46,7 +47,7 @@ export function Formations() {
                 </div>
 
                 <Link href="/formations">
-                    <button>Voir toute les formations</button>
+                    <button>Découvrir nos formations  <Image width={24} height={24} priority src='/images/right-arrow.png' alt="flèche pointant  à droite"/></button>
                 </Link>
             </section>
         </section>

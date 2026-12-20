@@ -728,7 +728,7 @@ footer .actions button {
     display: block;
     width: 100%;
     min-width: 0;
-    padding: 25px 0;
+    padding: 25px 0 40px 0;
     overflow: hidden;
     box-sizing: border-box;
 }
@@ -770,6 +770,11 @@ footer .actions button {
     width: 100%;
     display: flex;
     justify-content: center;
+}
+
+.formations-container button img {
+    width: 15px;
+    height: auto;
 }
 
 /* Skeleton de chargement */
@@ -1002,6 +1007,7 @@ footer .actions button {
 .formations-container > a button {
     background-color: var(--primary);
     color: var(--secondary);
+    font-weight: normal;
 }
 
 /* Flèches de navigation : conservées */
