@@ -728,7 +728,7 @@ footer .actions button {
     display: block;
     width: 100%;
     min-width: 0;
-    padding: 25px 0;
+    padding: 25px 0 40px 0;
     overflow: hidden;
     box-sizing: border-box;
 }
@@ -760,6 +760,21 @@ footer .actions button {
 
 .formations-container .formations-slider .swiper-slide {
     height: 300px;
+}
+
+.formations-container .f-c-link {
+    width: 100%;
+}
+
+.formations-container .f-c-link button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.formations-container button img {
+    width: 15px;
+    height: auto;
 }
 
 /* Skeleton de chargement */
@@ -925,11 +940,9 @@ footer .actions button {
 .formations-container .card {
     min-width: 200px;
     height: 300px;
-
     box-shadow:
         3px 3px 10px rgba(220, 220, 220, 0.524),
         -3px -3px 10px rgba(128, 128, 128, 0.524);
-
     border: 1px solid var(--primary);
     position: relative;
     cursor: pointer;
@@ -945,7 +958,7 @@ footer .actions button {
 .formations-container .card .formation-infos {
     background-color: var(--primary);
     width: 100%;
-    height: 126px;
+    height: 145px;
     position: absolute;
     bottom: 0;
     border-top: 1px solid var(--primary);
@@ -955,7 +968,7 @@ footer .actions button {
 
 .formations-container .card .formation-infos p {
     font-size: 11px;
-    margin-top: 10px;
+    margin-top: 15px;
     width: 100%;
 
     display: -webkit-box;
@@ -971,9 +984,7 @@ footer .actions button {
 }
 
 .formations-container .card .formation-infos button {
-    margin-top: 10px;
-    padding: 5px 10px;
-    font-size: 13px;
+    margin-top: 15px;
 }
 
 .formations-container .card .formation-image {
@@ -996,6 +1007,7 @@ footer .actions button {
 .formations-container > a button {
     background-color: var(--primary);
     color: var(--secondary);
+    font-weight: normal;
 }
 
 /* Flèches de navigation : conservées */

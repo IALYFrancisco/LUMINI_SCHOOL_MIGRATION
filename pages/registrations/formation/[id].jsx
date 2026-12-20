@@ -248,9 +248,9 @@ export default function Registrations({ formation: initialFormation }) {
                                         <h2>Frais à payer :</h2>
                                         <span className="coursePrice" title="Frais de formation">
                                             <Image width={24} height={24} src="/images/wallet.png" alt="location" priority/>
-                                            {f.coursePrice} Ar
+                                            {FormatCoursePrice(f.coursePrice)} Ar
                                         </span>
-                                        <p>Le montant <strong>{f.coursePrice} Ar</strong> à payer afin d'assiter à cette formation recouvre les <strong>5 jours successifs</strong> dédiés aux cours.</p>
+                                        <p>Le montant <strong>{FormatCoursePrice(f.coursePrice)} Ar</strong> à payer afin d'assiter à cette formation recouvre les <strong>5 jours successifs</strong> dédiés aux cours.</p>
                                     </li>
                                     <li className="details-element" id="location">
                                         <h2>L'endroit où se déroule la formation :</h2>
@@ -259,7 +259,10 @@ export default function Registrations({ formation: initialFormation }) {
                                             <li>
                                                 <h4>Descriptions :</h4>
                                                 <p>En face de Gamo se trouve un batîment de couleur entièrement blanche, la salle de formation se trouve dans son enceinte.</p>
-                                                <a href="" target="_blank">Voir sur google map</a>
+                                                <a href="https://www.google.com/maps/search/?api=1&query=Antananarivo" target="_blank" rel="noopener noreferrer">
+                                                    Voir sur google map
+                                                    <Image src="/images/external-link.png" alt="lien externe" width={24} height={24} priority />
+                                                </a>
                                             </li>
                                             <li>
                                                 <h4>Images pour plus de détails :</h4>

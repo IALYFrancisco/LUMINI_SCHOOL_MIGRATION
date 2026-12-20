@@ -5,6 +5,7 @@ import { FormationsSlider } from "./formations-slider";
 import axios from "axios";
 import Link from "next/link";
 import "swiper/css";
+import Image from "next/image";
 
 export function Formations() {
     const [formations, setFormations] = useState([]);
@@ -32,12 +33,9 @@ export function Formations() {
         <section id="demo-formations">
             <section className="formations-container">
                 <div className="head">
-                    <h2>Jetez un coup d'oeil à nos formations</h2>
+                    <h2>Découvrez nos formations en informatique et en programmation</h2>
                     <p>
-                        On propose aux apprentis des modules de formation
-                        de haute qualité avec des supports, fruits de
-                        prudence et d'amour. Nos formations sont variées
-                        sur tout les secteurs de l'informatique.
+                        Explorez nos différents programmes de formation, leurs contenus pédagogiques et les compétences abordées dans chaque parcours. Consultez les formations actuellement disponibles et trouvez celle qui correspond à vos objectifs 🎯.
                     </p>
                 </div>
 
@@ -49,7 +47,7 @@ export function Formations() {
                 </div>
 
                 <Link href="/formations">
-                    <button>Voir toute les formations</button>
+                    <button>Découvrir nos formations  <Image width={24} height={24} priority src='/images/right-arrow.png' alt="flèche pointant  à droite"/></button>
                 </Link>
             </section>
         </section>
