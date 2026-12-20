@@ -762,6 +762,16 @@ footer .actions button {
     height: 300px;
 }
 
+.formations-container .f-c-link {
+    width: 100%;
+}
+
+.formations-container .f-c-link button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
 /* Skeleton de chargement */
 .formations-container .card-skeleton {
     position: relative;

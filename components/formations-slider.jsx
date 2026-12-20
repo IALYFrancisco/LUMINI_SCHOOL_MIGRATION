@@ -118,6 +118,7 @@ export function FormationsSlider({ formations, loading }) {
 
                                     <Link
                                         href={`/registrations/formation/${formation._id}`}
+                                        className="f-c-link"
                                     >
                                         <button>Voir le programme</button>
                                     </Link>
