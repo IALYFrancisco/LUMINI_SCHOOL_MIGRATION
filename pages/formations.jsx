@@ -69,7 +69,7 @@ export default function FormationsPage(){
                                         <h4>{formation.title}</h4>
                                         <p>{formation.description}</p>
                                         <Link href={`/registrations/formation/${formation._id}`}>
-                                            <button>S'inscrire</button>
+                                            <button>Voir le programme</button>
                                         </Link>
                                     </div>
                                 </div>
