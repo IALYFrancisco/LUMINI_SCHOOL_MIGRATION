@@ -32,7 +32,7 @@ export function Formations() {
         <section id="demo-formations">
             <section className="formations-container">
                 <div className="head">
-                    <h2>Jetez un coup d'oeil à nos formations</h2>
+                    <h2>Découvrez nos formations en informatique et en programmation</h2>
                     <p>
                         On propose aux apprentis des modules de formation
                         de haute qualité avec des supports, fruits de
