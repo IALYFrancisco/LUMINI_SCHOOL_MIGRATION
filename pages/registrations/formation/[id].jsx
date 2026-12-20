@@ -259,7 +259,10 @@ export default function Registrations({ formation: initialFormation }) {
                                             <li>
                                                 <h4>Descriptions :</h4>
                                                 <p>En face de Gamo se trouve un batîment de couleur entièrement blanche, la salle de formation se trouve dans son enceinte.</p>
-                                                <a href="" target="_blank">Voir sur google map</a>
+                                                <a href="" target="_blank">
+                                                    Voir sur google map
+                                                    <Image src="/images/external-link.png" alt="lien externe" width={24} height={24} priority />
+                                                </a>
                                             </li>
                                             <li>
                                                 <h4>Images pour plus de détails :</h4>
