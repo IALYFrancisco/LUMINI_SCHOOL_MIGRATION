@@ -47,7 +47,7 @@ export function Formations() {
                 </div>
 
                 <Link href="/formations">
-                    <button>Découvrir nos formations  <Image width={24} height={24} priority src='/images/right-arrow.png' alt="flèche pointant  à droite"/></button>
+                    <button>Découvrir nos formations  <Image width={24} height={24} priority src='/images/right-arrow.png' alt="flèche pointant à droite"/></button>
                 </Link>
             </section>
         </section>
