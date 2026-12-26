@@ -78,7 +78,7 @@ export function ArticlesSlider({ articles, loading }) {
                         delay: 3000,
                         disableOnInteraction: false
                     }}
-                    loop={!loading && articles.length > 3}
+                    loop={!loading && articles.length >= 3}
                     spaceBetween={30}
                     slidesPerView={3}
                     modules={[Autoplay]}
