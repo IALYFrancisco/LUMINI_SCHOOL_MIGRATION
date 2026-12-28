@@ -47,7 +47,7 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> Il est temps que tous les jeunes, adultes, enfants de nos povinces soient beaucoup familiarisés au monde de l'informatique. Ainsi ils apprennent les grands moyens afin de réaliser des grandes idées. <em>"</em></p>
+                        <p>« Il est important que les jeunes, les adultes et les enfants puissent se familiariser davantage avec le monde de l'informatique. Cela leur permet d'acquérir les connaissances et les moyens nécessaires pour concrétiser leurs idées. »</p>
                     </div>
                 </div>
                 <div className="card">
@@ -61,7 +61,7 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> Avec un tel projet, matûre et ambitieux, on peut espérer qu'on aura plus des manques des ressources humaines d'ici un ans. Chaque post sera occupé de professionnel déterminé, compétant et prêt à donner à fond leurs connaissances. <em>"</em></p>
+                        <p>« Avec un projet aussi ambitieux et bien pensé, on peut espérer voir émerger davantage de professionnels qualifiés. Chaque poste pourra être occupé par des personnes compétentes, déterminées et prêtes à partager leurs connaissances. »</p>
                     </div>
                 </div>
                 <div className="card">
