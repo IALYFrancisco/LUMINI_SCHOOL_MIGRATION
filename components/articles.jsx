@@ -39,12 +39,10 @@ export function Articles() {
                 </div>
 
                 <div className="right">
-                    <h2>Mettez-vous à nos places juste un instant</h2>
-
+                    <h2>Explorez le monde de l’informatique à travers nos articles</h2>
                     <p>
-                        On partage aussi au monde entier notre point de vue vis à vis d'un sujet. On parle à travers nos articles des événements passés 🌿, nos perceptions du présent 🍃 et nos visions du futur 🍂.
+                        De l’informatique ⌨️ au développement web 💡, nos articles explorent la programmation, les nouvelles technologies 🚀 et les bonnes pratiques pour enrichir vos connaissances.
                     </p>
-
                     <Link href="/articles">
                         <button>Voir touts les articles</button>
                     </Link>
