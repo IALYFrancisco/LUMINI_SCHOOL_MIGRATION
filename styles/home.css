@@ -404,8 +404,7 @@ header .img-container {
 .avis button {
     background-color: var(--fourth);
     color: var(--secondary);
-    font-weight: 600;
-    padding: 10px 15px;
+    font-weight: normal;
     border: none;
     transition: .4s;
     display: flex;

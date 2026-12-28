@@ -95,12 +95,12 @@ export function Avis(){
                 </div>
             </section>
             <div className="actions">
-                <a href="#contact">
-                    <button>Contacter LUMINI School</button>
-                </a>
                 <Link href="/formations">
                     <button>Voir toutes les formations</button>
                 </Link>
+                <a href="#contact">
+                    <button>Contacter LUMINI School</button>
+                </a>
             </div>
         </section>
     )
