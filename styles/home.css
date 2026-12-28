@@ -1067,12 +1067,25 @@ footer .actions button {
     color: var(--secondary);
 }
 
+.blog-container .article-card-reveal {
+    opacity: 0;
+    animation: articleCardFade 0.5s ease forwards;
+}
+
+@keyframes articleCardFade {
+    from{
+        opacity: 0;
+    }to{
+        opacity: 1;
+    }
+}
+
 .blog-container > section {
     display: flex;
     max-width: 1440px;
     margin: auto;
-    column-gap: 100px;
     padding: 100px;
+    justify-content: space-between;
 }
 
 .blog-container .left {
@@ -1091,7 +1104,7 @@ footer .actions button {
 }
 
 .blog-container .right {
-    width: 50%;
+    width: calc(100% - 100px - 58%);
 }
 
 .blog-container .right h2 {
@@ -1115,6 +1128,9 @@ footer .actions button {
     position: relative;
     cursor: pointer;
     transition: .3s;
+
+    min-width: 200px;
+
 }
 
 .blog-container .card .blog-image {
@@ -1160,6 +1176,150 @@ footer .actions button {
     border-top: 1px solid var(--fourth);
     padding: 8px;
     color: var(--secondary);
+}
+
+/* Conteneur du slider */
+.blog-container .articles-slider {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Swiper */
+.blog-container .articles-slider .swiper {
+    width: 100%;
+    min-width: 0;
+}
+
+.blog-container .articles-slider .swiper-wrapper {
+    min-height: 300px;
+}
+
+.blog-container .articles-slider .swiper-slide {
+    height: 300px;
+}
+
+/* Skeleton */
+.blog-container .article-card-skeleton {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border: 1px solid var(--fourth);
+    box-shadow:
+        3px 3px 10px rgba(77, 77, 77, 0.577),
+        -3px -3px 10px rgba(135, 131, 131, 0.242);
+    background: var(--secondary);
+}
+
+.blog-container .article-card-skeleton-shimmer {
+    position: absolute;
+    top: 0;
+    left: -50%;
+    width: 50%;
+    height: 100%;
+    pointer-events: none;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.25),
+        rgba(255, 255, 255, 0.75),
+        rgba(255, 255, 255, 0.25),
+        transparent
+    );
+
+    animation: articles-shimmer 1.6s linear infinite;
+}
+
+@keyframes articles-shimmer {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(300%);
+    }
+}
+
+/* Skeleton superposé au Swiper */
+.blog-container .articles-skeleton-overlay {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 300px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition:
+        opacity 0.45s ease,
+        visibility 0s linear 0.45s;
+}
+
+.blog-container .articles-skeleton-overlay.is-visible {
+    opacity: 1;
+    visibility: visible;
+
+    transition:
+        opacity 0.45s ease,
+        visibility 0s;
+}
+
+/* 1 carte visible par défaut */
+.blog-container .articles-skeleton-overlay .article-card-skeleton:nth-child(n + 2) {
+    display: none;
+}
+
+/* 2 cartes */
+@media (min-width: 460px) {
+    .blog-container .articles-skeleton-overlay {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .blog-container .articles-skeleton-overlay .article-card-skeleton:nth-child(2) {
+        display: block;
+    }
+}
+
+/* 3 cartes */
+@media (min-width: 720px) {
+    .blog-container .articles-skeleton-overlay {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .blog-container .articles-skeleton-overlay .article-card-skeleton:nth-child(3) {
+        display: block;
+    }
+}
+
+/* Retour à 2 cartes */
+@media (min-width: 768px) {
+    .blog-container .articles-skeleton-overlay {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .blog-container .articles-skeleton-overlay .article-card-skeleton:nth-child(3) {
+        display: none;
+    }
+}
+
+/* Retour à 3 cartes */
+@media (min-width: 1350px) {
+    .blog-container .articles-skeleton-overlay {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .blog-container .articles-skeleton-overlay .article-card-skeleton:nth-child(3) {
+        display: block;
+    }
 }
 
 @media only screen and (max-width: 1160px) {
