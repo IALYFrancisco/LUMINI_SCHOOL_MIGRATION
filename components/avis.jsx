@@ -76,7 +76,7 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> Je n'ai jamais su que se former en informatique peut être si facile que je le croiais. Mais grâce à LUMINI School tout s'est dévenu possible et je comprends mieux que l'informatique est une base fiable. "Big thx 👌" à leur équipe. <em>"</em></p>
+                        <p>« Je ne pensais pas que se former en informatique pouvait être aussi accessible. Grâce à LUMINI School, j'ai pu progresser et mieux comprendre l'importance de l'informatique. Un grand merci à toute l'équipe ! 👌 »</p>
                     </div>
                 </div>
                 <div className="card">
@@ -90,7 +90,7 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> Enfin un cadre de formation matûre et fiable pour les apprenants. LUMINI School ravive l'espoir qu'avait nos jeunes en les préparant des formations à objectif bien basé et qui projete vers le monde du futur. On compte sur vous. <em>"</em></p>
+                        <p>« Enfin un cadre de formation sérieux et fiable pour les apprenants ! LUMINI School redonne espoir aux jeunes en leur proposant des formations avec des objectifs clairs, pour mieux les préparer aux défis du monde professionnel. On compte sur vous ! »</p>
                     </div>
                 </div>
             </section>
