@@ -92,7 +92,7 @@ export function ArticlesSlider({ articles, loading }) {
                 >
                     {articles.map((article) => (
                         <SwiperSlide key={article._id}>
-                            <article className="card">
+                            <article className="card article-card-reveal">
                                 <div className="blog-image">
                                     <Image
                                         src={

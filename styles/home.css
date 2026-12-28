@@ -1067,6 +1067,19 @@ footer .actions button {
     color: var(--secondary);
 }
 
+.blog-container .article-card-reveal {
+    opacity: 0;
+    animation: articleCardFade 0.5s ease forwards;
+}
+
+@keyframes articleCardFade {
+    from{
+        opacity: 0;
+    }to{
+        opacity: 1;
+    }
+}
+
 .blog-container > section {
     display: flex;
     max-width: 1440px;
