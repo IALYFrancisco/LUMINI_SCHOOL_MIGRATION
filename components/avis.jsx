@@ -5,8 +5,8 @@ import Image from "next/image"
 export function Avis(){
     return(
         <section className="avis">
-            <h2>Ce qu'ils disent à propos de nous 😊 :</h2>
-            <p>Tout le monde sont libre de dire ce qu'il pense de nous. S'il s'agit de critique, on améliore. Dans le cas d'encouragement, on s'épanouit de joie. Vos petits mots nous tiennent beaucoup à coeur 🌺.</p>
+            <h2>Ils partagent leur expérience avec LUMINI School 😊 :</h2>
+            <p>Découvrez les témoignages de nos apprenants, formateurs et partenaires sur nos formations en informatique et notre approche pédagogique. Vos retours nous encouragent à progresser et à améliorer continuellement notre accompagnement 🌺.</p>
             <section className="comments-container">
                 <div className="card">
                     <div className="info-user">
@@ -19,7 +19,7 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> Le service qu'offre LUMINI School est très utile pour les habitants de Madagascar surtout ceux de Toamasina car la plupart des étudiants, jeunes chercheurs en informatique sont en manque de cadre pédagogique. <em>"</em></p>
+                        <p>« LUMINI School propose un service particulièrement utile. Beaucoup d'étudiants et de jeunes passionnés d'informatique manquent encore d'un cadre pédagogique adapté pour développer leurs compétences. »</p>
                     </div>
                 </div>
                 <div className="card">
@@ -33,8 +33,7 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> J'adore la méthode que vous employer pour former vos apprentis. Les formateurs sont cool, on s'entend bien avec eux, le courant se passe bien et on se sens bien formé. <br />
-                        Vive LUMINI School ✊, <em>#</em>luminischool <em>"</em></p>
+                        <p>« J'adore la méthode utilisée pour former les apprenants. Les formateurs sont sympathiques, l'ambiance est agréable et les échanges se passent très bien. On se sent vraiment bien accompagné tout au long de la formation. Vive LUMINI School ! ✊ »</p>
                     </div>
                 </div>
                 <div className="card">
@@ -48,7 +47,7 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> Il est temps que tous les jeunes, adultes, enfants de nos povinces soient beaucoup familiarisés au monde de l'informatique. Ainsi ils apprennent les grands moyens afin de réaliser des grandes idées. <em>"</em></p>
+                        <p>« Il est important que les jeunes, les adultes et les enfants puissent se familiariser davantage avec le monde de l'informatique. Cela leur permet d'acquérir les connaissances et les moyens nécessaires pour concrétiser leurs idées. »</p>
                     </div>
                 </div>
                 <div className="card">
@@ -62,7 +61,7 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> Avec un tel projet, matûre et ambitieux, on peut espérer qu'on aura plus des manques des ressources humaines d'ici un ans. Chaque post sera occupé de professionnel déterminé, compétant et prêt à donner à fond leurs connaissances. <em>"</em></p>
+                        <p>« Avec un projet aussi ambitieux et bien pensé, on peut espérer voir émerger davantage de professionnels qualifiés. Chaque poste pourra être occupé par des personnes compétentes, déterminées et prêtes à partager leurs connaissances. »</p>
                     </div>
                 </div>
                 <div className="card">
@@ -77,7 +76,7 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> Je n'ai jamais su que se former en informatique peut être si facile que je le croiais. Mais grâce à LUMINI School tout s'est dévenu possible et je comprends mieux que l'informatique est une base fiable. "Big thx 👌" à leur équipe. <em>"</em></p>
+                        <p>« Je ne pensais pas que se former en informatique pouvait être aussi accessible. Grâce à LUMINI School, j'ai pu progresser et mieux comprendre l'importance de l'informatique. Un grand merci à toute l'équipe ! 👌 »</p>
                     </div>
                 </div>
                 <div className="card">
@@ -91,17 +90,17 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> Enfin un cadre de formation matûre et fiable pour les apprenants. LUMINI School ravive l'espoir qu'avait nos jeunes en les préparant des formations à objectif bien basé et qui projete vers le monde du futur. On compte sur vous. <em>"</em></p>
+                        <p>« Enfin un cadre de formation sérieux et fiable pour les apprenants ! LUMINI School redonne espoir aux jeunes en leur proposant des formations avec des objectifs clairs, pour mieux les préparer aux défis du monde professionnel. On compte sur vous ! »</p>
                     </div>
                 </div>
             </section>
             <div className="actions">
-                <a href="#contact">
-                    <button>Contacter LUMINI School</button>
-                </a>
                 <Link href="/formations">
                     <button>Voir toutes les formations</button>
                 </Link>
+                <a href="#contact">
+                    <button>Contacter LUMINI School</button>
+                </a>
             </div>
         </section>
     )
