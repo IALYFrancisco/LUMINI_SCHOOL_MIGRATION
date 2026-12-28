@@ -19,7 +19,7 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> Le service qu'offre LUMINI School est très utile pour les habitants de Madagascar surtout ceux de Toamasina car la plupart des étudiants, jeunes chercheurs en informatique sont en manque de cadre pédagogique. <em>"</em></p>
+                        <p>« LUMINI School propose un service particulièrement utile. Beaucoup d'étudiants et de jeunes passionnés d'informatique manquent encore d'un cadre pédagogique adapté pour développer leurs compétences. »</p>
                     </div>
                 </div>
                 <div className="card">
@@ -33,8 +33,7 @@ export function Avis(){
                         </div>
                     </div>
                     <div className="message">
-                        <p><em>"</em> J'adore la méthode que vous employer pour former vos apprentis. Les formateurs sont cool, on s'entend bien avec eux, le courant se passe bien et on se sens bien formé. <br />
-                        Vive LUMINI School ✊, <em>#</em>luminischool <em>"</em></p>
+                        <p>« J'adore la méthode utilisée pour former les apprenants. Les formateurs sont sympathiques, l'ambiance est agréable et les échanges se passent très bien. On se sent vraiment bien accompagné tout au long de la formation. Vive LUMINI School ! ✊ »</p>
                     </div>
                 </div>
                 <div className="card">
