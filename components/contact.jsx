@@ -73,15 +73,17 @@ export function Contact(){
                     <h2>Besoin de nous contacter directement ?</h2>
                     <p>Vous préférez échanger directement avec LUMINI School ? Retrouvez ci-dessous nos différentes coordonnées pour nous joindre et obtenir les renseignements dont vous avez besoin.</p>
                     <div className="cards-container">
-                        <div className="card">
-                            <div className="icon-container">
-                                <Image src="/images/phone.png" alt="icone téléphone" width={50} height={50} priority />
+                        <a href="tel:+261344763578">
+                            <div className="card">
+                                <div className="icon-container">
+                                    <Image src="/images/phone.png" alt="icone téléphone" width={50} height={50} priority />
+                                </div>
+                                <div className="contact-info">
+                                    <h3>Téléphone</h3>
+                                    <p>+261 34 47 635 78</p>
+                                </div>
                             </div>
-                            <div className="contact-info">
-                                <h3>Téléphone</h3>
-                                <p>+261 34 47 635 78</p>
-                            </div>
-                        </div>
+                        </a>
                         <a href="mailto:ialyfrancisco7@gmail.com">
                             <div className="card">
                                 <div className="icon-container">
