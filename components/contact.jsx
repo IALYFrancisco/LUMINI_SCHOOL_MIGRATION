@@ -37,8 +37,8 @@ export function Contact(){
         <div className="contact-container" id="contact">
             <section className="contact">
                 <div className="left">
-                    <h2>Laissez-nous un message :</h2>
-                    <p>Laissez-nous un message et on vous répondra après 🤞. Tout type de message est permit alors n'hésitez pas à écrire.</p>
+                    <h2>Contactez LUMINI School</h2>
+                    <p>Une question sur nos formations en informatique, une proposition de partenariat ou une demande de renseignement ? Nous sommes à votre écoute. 💬 Envoyez-nous votre message et notre équipe vous répondra dans les meilleurs délais.</p>
                     <form onSubmit={handleSubmit(_handleSubmit)}>
                         <div className="element">
                             <label htmlFor="user-name">Entrez votre nom complet :</label>
