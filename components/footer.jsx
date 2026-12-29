@@ -59,8 +59,10 @@ export function Footer(){
                             </Link>
                         </li>
                         <li>
-                            <Image src="/images/phone (1).png" alt="icone téléphone" width={50} height={50} priority />
-                            +261 34 47 635 78
+                            <a href="tel:+261344763578">
+                                <Image src="/images/phone (1).png" alt="icone téléphone" width={50} height={50} priority />
+                                +261 34 47 635 78
+                            </a>
                         </li>
                         <li>
                             <a href="mailto:ialyfrancisco7@gmail.com">
