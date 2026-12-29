@@ -41,11 +41,11 @@ export default function FormationsPage(){
                 <link rel="canonical" href="https://luminischool.onrender.com/formations" />
                 <meta name="description" content="Explorez toutes les formations proposées sur LUMINI School, la plateforme de formation en informatique. Accédez facilement aux informations et détails en ligne pour préparer votre parcours."/>
 
-                <meta property="og:title" content="Formations | LUMINI School - Plateforme de formation en informatique" />
+                <meta property="og:title" content="Toutes nos formations en informatique | LUMINI School" />
                 <meta property="og:description" content="Explorez toutes les formations proposées sur LUMINI School, la plateforme de formation en informatique. Accédez facilement aux informations et détails en ligne pour préparer votre parcours."/>
                 <meta property="og:url" content="https://luminischool.onrender.com/formations" />
            
-                <meta name="twitter:title" content="Formations | LUMINI School - Plateforme de formation en informatique" />
+                <meta name="twitter:title" content="Toutes nos formations en informatique | LUMINI School" />
                 <meta name="twitter:description" content="Explorez toutes les formations proposées sur LUMINI School, la plateforme de formation en informatique. Accédez facilement aux informations et détails en ligne pour préparer votre parcours." />
             </Head>
             <Nav></Nav>
