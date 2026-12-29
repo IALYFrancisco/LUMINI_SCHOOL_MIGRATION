@@ -51,8 +51,8 @@ export default function FormationsPage(){
             <Nav></Nav>
             <section className="formations-page">
                 <div className="head">
-                    <h1>Toute nos formations :</h1>
-                    <p>Ci-dessous la liste de toute nos formations. Elles sont issues des branches existantes du secteur de l'informatique et ont été éléborées par nous-même afin de garantir leurs contenus ✨.</p>
+                    <h1>Des formations pour développer vos compétences en informatique :</h1>
+                    <p>Découvrez notre catalogue de formations couvrant différents domaines de l'informatique. Chaque programme est conçu par LUMINI School pour vous permettre d'acquérir des connaissances et de développer des compétences pratiques dans votre parcours d'apprentissage ✨.</p>
                     <div className="actions">
                         <input type="text" name="formation" id="" value={prompt} onChange={(e)=>setPrompt(e.target.value)} placeholder="Recherchez des formations"/>
                     </div>
