@@ -1,3 +1,4 @@
+
 // This is the homepage of the application
 
 import { Header } from "@/components/header";
@@ -9,6 +10,7 @@ import { Footer } from "@/components/footer";
 
 import Head from "next/head";
 import axios from "axios";
+import DOMPurify from "isomorphic-dompurify";
 
 import "swiper/css";
 
@@ -17,24 +19,57 @@ export async function getStaticProps() {
 
     try {
 
-        const response = await axios.get(
-            `${process.env.NEXT_PUBLIC_API_BASE_URL}/formation/get`
-        );
+        const [formationsResponse, articlesResponse] = await Promise.all([
 
-        const formations = response.data.filter(
+            axios.get(
+                `${process.env.NEXT_PUBLIC_API_BASE_URL}/formation/get`
+            ),
+
+            axios.get(
+                `${process.env.NEXT_PUBLIC_API_BASE_URL}/article/get`
+            )
+
+        ]);
+
+
+        const formations = formationsResponse.data.filter(
             formation => formation.published === true
         );
 
+
+        const articles = articlesResponse.data
+
+            .filter(article => article.published === true)
+
+            .map(article => ({
+
+                ...article,
+
+                contentsPreview: DOMPurify.sanitize(
+                    article.contents || "",
+                    {
+                        ALLOWED_TAGS: [],
+                        ALLOWED_ATTR: []
+                    }
+                )
+
+            }));
+
+
         return {
+
             props: {
-                formations
+                formations,
+                articles
             }
+
         };
+
 
     } catch (error) {
 
         console.error(
-            "Erreur lors de la récupération des formations :",
+            "Erreur lors de la récupération des données de la page d'accueil :",
             error.message
         );
 
@@ -45,7 +80,7 @@ export async function getStaticProps() {
 }
 
 
-export default function Home({ formations }) {
+export default function Home({ formations, articles }) {
 
     return (
         <>
@@ -98,7 +133,7 @@ export default function Home({ formations }) {
 
             <Formations formations={formations} />
 
-            <Articles />
+            <Articles articles={articles} />
 
             <Avis />
 
