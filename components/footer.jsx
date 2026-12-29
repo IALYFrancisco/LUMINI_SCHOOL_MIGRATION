@@ -18,7 +18,7 @@ export function Footer(){
                             </Link>
                         </li>
                         <li>
-                            <p><Link href="/">LUMINI School</Link> est une organisation  qui s'est engagée au devoir de former tout les citoyens. Elle transmet ses espoirs à ses apprenties à travers des environnements et cadre de formation convivial ✍ .</p>
+                            <p>« <Link href="/">LUMINI School</Link> est une plateforme dédiée à la formation en informatique, à la programmation et au développement web. Elle accompagne les apprenants dans l'acquisition de nouvelles compétences grâce à des contenus pédagogiques et des parcours de formation adaptés 🚀. »</p>
                         </li>
                         <li className="actions">
                             <Link href="/authentication/login">
