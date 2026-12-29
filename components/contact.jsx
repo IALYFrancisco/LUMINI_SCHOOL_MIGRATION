@@ -70,8 +70,8 @@ export function Contact(){
                     </form>
                 </div>
                 <div className="right">
-                    <h2>Avez-vous une urgence ?</h2>
-                    <p>Si vous avez une urgence, utilisez l'un des contacts suivants pour contacter directement LUMINI School.</p>
+                    <h2>Besoin de nous contacter directement ?</h2>
+                    <p>Vous préférez échanger directement avec LUMINI School ? Retrouvez ci-dessous nos différentes coordonnées pour nous joindre et obtenir les renseignements dont vous avez besoin.</p>
                     <div className="cards-container">
                         <div className="card">
                             <div className="icon-container">
