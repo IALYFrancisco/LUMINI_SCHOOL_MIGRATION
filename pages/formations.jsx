@@ -6,6 +6,7 @@ import Link from "next/link"
 import Loading from '@/components/loading'
 import Head from 'next/head'
 import Image from 'next/image'
+import { Footer } from "@/components/footer";
 
 export default function FormationsPage(){
 
@@ -78,6 +79,7 @@ export default function FormationsPage(){
                     </> }
                 </div>
             </section>
+            <Footer/>
         </>
     )
 }
