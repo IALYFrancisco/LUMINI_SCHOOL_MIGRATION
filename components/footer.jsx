@@ -31,7 +31,7 @@ export function Footer(){
                     </ul>
                 </section>
                 <section>
-                    <h3>Menus</h3>
+                    <h3>Navigation</h3>
                     <ul>
                         <li>
                             <Link href="/" className={router.pathname === "/" ? "nav-link active" : "nav-link"}>
@@ -51,7 +51,7 @@ export function Footer(){
                     </ul>
                 </section>
                 <section>
-                    <h3>Nos contacts</h3>
+                    <h3>Nous contacter</h3>
                     <ul>
                         <li>
                             <Link href="/#contact">
@@ -70,7 +70,7 @@ export function Footer(){
                         </li>
                         <li>
                             <Image src="/images/gps (1).png" alt="icone localisation" width={50} height={50} priority />
-                            Mangarivotra, Parcelle 21/72, Lot 765, Toamasina 501
+                            Antsahameva, Lot IIF 3MWL, Antananarivo 101
                         </li>
                     </ul>
                 </section>
