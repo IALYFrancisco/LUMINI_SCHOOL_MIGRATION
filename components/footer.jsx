@@ -77,7 +77,7 @@ export function Footer(){
                     </ul>
                 </section>
                 <section>
-                    <h3>Légales</h3>
+                    <h3>Informations légales</h3>
                     <ul>
                         <li className="lg">
                             <Link href="/terms-and-conditions" className={router.pathname === "/terms-and-conditions" ? "nav-link active" : "nav-link"}>Conditions générales</Link>
@@ -102,7 +102,7 @@ export function Footer(){
             </footer>
             <section className="info-page">
                 <span className="left">
-                    <p>&copy; 2025 <Link href="/">LUMINI School</Link>. Tout droit réservés.</p>
+                    <p>&copy; {new Date().getFullYear()} <Link href="/">LUMINI School</Link>. Tout droit réservés.</p>
                 </span>
                 <span className="right">
                     <p>Fait avec 💖 par <a href="https://lumini.onrender.com" target="_blank" rel="noopener noreferrer">LUMINI</a></p>
