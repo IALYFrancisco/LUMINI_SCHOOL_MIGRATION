@@ -101,7 +101,7 @@ export function Contact(){
                             </div>
                             <div className="contact-info">
                                 <h3>Adresse du siège</h3>
-                                <p>Mangarivotra, Parcelle 21/72, Lot 765, Toamasina 501</p>
+                                <p>Antsahameva, Lot IIF 3MWL, Antananarivo 101</p>
                             </div>
                         </div>
                     </div>
