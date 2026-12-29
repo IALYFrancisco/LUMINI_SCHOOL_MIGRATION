@@ -39,14 +39,14 @@ export default function FormationsPage(){
             <Head>
                 <title>Toutes nos formations en informatique | LUMINI School</title>
                 <link rel="canonical" href="https://luminischool.onrender.com/formations" />
-                <meta name="description" content="Explorez toutes les formations proposées sur LUMINI School, la plateforme de formation en informatique. Accédez facilement aux informations et détails en ligne pour préparer votre parcours."/>
+                <meta name="description" content="Retrouvez toutes les formations disponibles sur LUMINI School et explorez les différents parcours pour développer vos compétences en informatique et en programmation."/>
 
                 <meta property="og:title" content="Toutes nos formations en informatique | LUMINI School" />
-                <meta property="og:description" content="Explorez toutes les formations proposées sur LUMINI School, la plateforme de formation en informatique. Accédez facilement aux informations et détails en ligne pour préparer votre parcours."/>
+                <meta property="og:description" content="Retrouvez toutes les formations disponibles sur LUMINI School et explorez les différents parcours pour développer vos compétences en informatique et en programmation."/>
                 <meta property="og:url" content="https://luminischool.onrender.com/formations" />
            
                 <meta name="twitter:title" content="Toutes nos formations en informatique | LUMINI School" />
-                <meta name="twitter:description" content="Explorez toutes les formations proposées sur LUMINI School, la plateforme de formation en informatique. Accédez facilement aux informations et détails en ligne pour préparer votre parcours." />
+                <meta name="twitter:description" content="Retrouvez toutes les formations disponibles sur LUMINI School et explorez les différents parcours pour développer vos compétences en informatique et en programmation." />
             </Head>
             <Nav></Nav>
             <section className="formations-page">
