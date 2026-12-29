@@ -18,7 +18,7 @@ export function Footer(){
                             </Link>
                         </li>
                         <li>
-                            <p><Link href="/">LUMINI School</Link> est une organisation  qui s'est engagée au devoir de former tout les citoyens. Elle transmet ses espoirs à ses apprenties à travers des environnements et cadre de formation convivial ✍ .</p>
+                            <p>« <Link href="/">LUMINI School</Link> est une plateforme dédiée à la formation en informatique, à la programmation et au développement web. Elle accompagne les apprenants dans l'acquisition de nouvelles compétences grâce à des contenus pédagogiques et des parcours de formation adaptés 🚀. »</p>
                         </li>
                         <li className="actions">
                             <Link href="/authentication/login">
@@ -31,7 +31,7 @@ export function Footer(){
                     </ul>
                 </section>
                 <section>
-                    <h3>Menus</h3>
+                    <h3>Navigation</h3>
                     <ul>
                         <li>
                             <Link href="/" className={router.pathname === "/" ? "nav-link active" : "nav-link"}>
@@ -51,7 +51,7 @@ export function Footer(){
                     </ul>
                 </section>
                 <section>
-                    <h3>Nos contacts</h3>
+                    <h3>Nous contacter</h3>
                     <ul>
                         <li>
                             <Link href="/#contact">
@@ -59,8 +59,10 @@ export function Footer(){
                             </Link>
                         </li>
                         <li>
-                            <Image src="/images/phone (1).png" alt="icone téléphone" width={50} height={50} priority />
-                            +261 34 47 635 78
+                            <a href="tel:+261344763578">
+                                <Image src="/images/phone (1).png" alt="icone téléphone" width={50} height={50} priority />
+                                +261 34 47 635 78
+                            </a>
                         </li>
                         <li>
                             <a href="mailto:ialyfrancisco7@gmail.com">
@@ -70,12 +72,12 @@ export function Footer(){
                         </li>
                         <li>
                             <Image src="/images/gps (1).png" alt="icone localisation" width={50} height={50} priority />
-                            Mangarivotra, Parcelle 21/72, Lot 765, Toamasina 501
+                            Antsahameva, Lot IIF 3MWL, Antananarivo 101
                         </li>
                     </ul>
                 </section>
                 <section>
-                    <h3>Légales</h3>
+                    <h3>Informations légales</h3>
                     <ul>
                         <li className="lg">
                             <Link href="/terms-and-conditions" className={router.pathname === "/terms-and-conditions" ? "nav-link active" : "nav-link"}>Conditions générales</Link>
@@ -100,7 +102,7 @@ export function Footer(){
             </footer>
             <section className="info-page">
                 <span className="left">
-                    <p>&copy; 2025 <Link href="/">LUMINI School</Link>. Tout droit réservés.</p>
+                    <p>&copy; {new Date().getFullYear()} <Link href="/">LUMINI School</Link>. Tout droit réservés.</p>
                 </span>
                 <span className="right">
                     <p>Fait avec 💖 par <a href="https://lumini.onrender.com" target="_blank" rel="noopener noreferrer">LUMINI</a></p>

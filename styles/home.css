@@ -669,6 +669,7 @@ footer .actions {
 footer .actions button {
     background-color: var(--fourth);
     color: var(--secondary);
+    font-weight: normal;
 }
 
 .info-page {
