@@ -37,7 +37,7 @@ export default function FormationsPage(){
     if(formations) return(
         <>
             <Head>
-                <title>Formations | LUMINI School - Plateforme de formation en informatique</title>
+                <title>Toutes nos formations en informatique | LUMINI School</title>
                 <link rel="canonical" href="https://luminischool.onrender.com/formations" />
                 <meta name="description" content="Explorez toutes les formations proposées sur LUMINI School, la plateforme de formation en informatique. Accédez facilement aux informations et détails en ligne pour préparer votre parcours."/>
 
