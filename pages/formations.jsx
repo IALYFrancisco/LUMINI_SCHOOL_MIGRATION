@@ -6,6 +6,7 @@ import Link from "next/link"
 import Loading from '@/components/loading'
 import Head from 'next/head'
 import Image from 'next/image'
+import { Footer } from "@/components/footer";
 
 export default function FormationsPage(){
 
@@ -37,22 +38,22 @@ export default function FormationsPage(){
     if(formations) return(
         <>
             <Head>
-                <title>Formations | LUMINI School - Plateforme de formation en informatique</title>
+                <title>Toutes nos formations en informatique | LUMINI School</title>
                 <link rel="canonical" href="https://luminischool.onrender.com/formations" />
-                <meta name="description" content="Explorez toutes les formations proposées sur LUMINI School, la plateforme de formation en informatique. Accédez facilement aux informations et détails en ligne pour préparer votre parcours."/>
+                <meta name="description" content="Retrouvez toutes les formations disponibles sur LUMINI School et explorez les différents parcours pour développer vos compétences en informatique et en programmation."/>
 
-                <meta property="og:title" content="Formations | LUMINI School - Plateforme de formation en informatique" />
-                <meta property="og:description" content="Explorez toutes les formations proposées sur LUMINI School, la plateforme de formation en informatique. Accédez facilement aux informations et détails en ligne pour préparer votre parcours."/>
+                <meta property="og:title" content="Toutes nos formations en informatique | LUMINI School" />
+                <meta property="og:description" content="Retrouvez toutes les formations disponibles sur LUMINI School et explorez les différents parcours pour développer vos compétences en informatique et en programmation."/>
                 <meta property="og:url" content="https://luminischool.onrender.com/formations" />
            
-                <meta name="twitter:title" content="Formations | LUMINI School - Plateforme de formation en informatique" />
-                <meta name="twitter:description" content="Explorez toutes les formations proposées sur LUMINI School, la plateforme de formation en informatique. Accédez facilement aux informations et détails en ligne pour préparer votre parcours." />
+                <meta name="twitter:title" content="Toutes nos formations en informatique | LUMINI School" />
+                <meta name="twitter:description" content="Retrouvez toutes les formations disponibles sur LUMINI School et explorez les différents parcours pour développer vos compétences en informatique et en programmation." />
             </Head>
             <Nav></Nav>
             <section className="formations-page">
                 <div className="head">
-                    <h1>Toute nos formations :</h1>
-                    <p>Ci-dessous la liste de toute nos formations. Elles sont issues des branches existantes du secteur de l'informatique et ont été éléborées par nous-même afin de garantir leurs contenus ✨.</p>
+                    <h1>Des formations pour développer vos compétences en informatique :</h1>
+                    <p>Découvrez notre catalogue de formations couvrant différents domaines de l'informatique. Chaque programme est conçu par LUMINI School pour vous permettre d'acquérir des connaissances et de développer des compétences pratiques dans votre parcours d'apprentissage ✨.</p>
                     <div className="actions">
                         <input type="text" name="formation" id="" value={prompt} onChange={(e)=>setPrompt(e.target.value)} placeholder="Recherchez des formations"/>
                     </div>
@@ -78,6 +79,7 @@ export default function FormationsPage(){
                     </> }
                 </div>
             </section>
+            <Footer/>
         </>
     )
 }
