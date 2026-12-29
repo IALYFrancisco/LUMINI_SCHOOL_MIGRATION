@@ -90,7 +90,7 @@ export function Contact(){
                                     <Image src="/images/envelope.png" alt="icone envelope" width={50} height={50} priority />
                                 </div>
                                 <div className="contact-info">
-                                    <h3>Email</h3>
+                                    <h3>E-mail</h3>
                                     <p>ialyfrancisco7@gmail.com</p>
                                 </div>
                             </div>
@@ -100,7 +100,7 @@ export function Contact(){
                                 <Image src="/images/gps.png" alt="icone localisation" width={50} height={50} priority />
                             </div>
                             <div className="contact-info">
-                                <h3>Adresse</h3>
+                                <h3>Adresse du siège</h3>
                                 <p>Mangarivotra, Parcelle 21/72, Lot 765, Toamasina 501</p>
                             </div>
                         </div>
