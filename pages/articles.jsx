@@ -52,9 +52,9 @@ export default function ArticlesPage(){
             <section className="formations-page">
                 <div className="head">
                     <h1>Tous nos articles sur l'informatique :</h1>
-                    <p>Former et informer les gens est une occupation de haut niveau. Non seulement un dévoir sacré mais aussi une manière d'éduquer. Ceci dit, nos pensées sont à la portée de tous à travers nos articles  📜.</p>
+                    <p>De l'installation d'un système d'exploitation à la création d'applications, en passant par la programmation et la conception d'interfaces web, nos publications abordent différentes facettes de l'informatique et partagent des connaissances utiles à votre apprentissage. 📜</p>
                     <div className="actions">
-                        <input type="text" name="formation" id="" value={prompt} onChange={(e)=>setPrompt(e.target.value)} placeholder="Rehcreche d'article"/>
+                        <input type="text" name="formation" id="" value={prompt} onChange={(e)=>setPrompt(e.target.value)} placeholder="Rechercher un article..."/>
                     </div>
                 </div>
                 <div className="body">
