@@ -7,6 +7,8 @@ import DOMPurify from "isomorphic-dompurify"
 import Link from "next/link"
 import Head from "next/head"
 import Image from "next/image"
+import { Footer } from "@/components/footer"
+
 
 export default function ArticlesPage(){
 
@@ -78,6 +80,7 @@ export default function ArticlesPage(){
                     </> }
                 </div>
             </section>
+            <Footer />
         </>
     )
 }
