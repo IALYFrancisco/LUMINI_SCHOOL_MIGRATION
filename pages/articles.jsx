@@ -39,14 +39,14 @@ export default function ArticlesPage(){
             <Head>
                 <title>Articles et ressources en informatique | LUMINI School</title>
                 <link rel="canonical" href="https://luminischool.onrender.com/articles" />
-                <meta name="description" content="Découvrez tous les articles de LUMINI School : conseils, astuces et actualités sur les métiers de l'informatique, le développement web et les formations disponibles." />
+                <meta name="description" content="Retrouvez les articles de LUMINI School : tutoriels, conseils et ressources pratiques en informatique, programmation et développement web et mobile." />
 
                 <meta property="og:title" content="Articles et ressources en informatique | LUMINI School" />
                 <meta property="og:url" content="https://luminischool.onrender.com/articles" />
-                <meta property="og:description" content="Découvrez tous les articles de LUMINI School : conseils, astuces et actualités sur les métiers de l'informatique, le développement web et les formations disponibles."/>
+                <meta property="og:description" content="Retrouvez les articles de LUMINI School : tutoriels, conseils et ressources pratiques en informatique, programmation et développement web et mobile."/>
 
                 <meta name="twitter:title" content="Articles et ressources en informatique | LUMINI School" />
-                <meta name="twitter:description" content="Découvrez tous les articles de LUMINI School : conseils, astuces et actualités sur les métiers de l'informatique, le développement web et les formations disponibles." />
+                <meta name="twitter:description" content="Retrouvez les articles de LUMINI School : tutoriels, conseils et ressources pratiques en informatique, programmation et développement web et mobile." />
             </Head>
             <Nav></Nav>
             <section className="formations-page">
